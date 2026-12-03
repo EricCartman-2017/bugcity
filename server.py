@@ -5745,6 +5745,10 @@ def acct_fills_today():
         return ACCT["data"]
     ACCT["at"] = time.time()
     out = {"ok": False, "fills": [], "trips": [], "pnl": 0.0}
+    if not PAPER_ACC:
+        out["err"] = "no paper account set (BUGCITY_PAPER_ACC)"
+        ACCT["data"] = out
+        return out
     try:
         try:
             from moomoo import OpenSecTradeContext, TrdMarket, TrdEnv, SecurityFirm, RET_OK
