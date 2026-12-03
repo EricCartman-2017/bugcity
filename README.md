@@ -11,11 +11,11 @@ signed in with your own account.
 ## Quick start (let your AI do it)
 Open Claude Code, Gemini CLI or Codex in an empty folder and say:
 
-> Clone <this repo URL> and set it up for me by following its AGENTS.md.
+> Clone https://github.com/EricCartman-2017/bugcity and set it up for me by following its AGENTS.md.
 
 ## Manual start
 ```bash
-git clone <this repo URL> bugcity && cd bugcity
+git clone https://github.com/EricCartman-2017/bugcity bugcity && cd bugcity
 python3 -m venv .venv && ./.venv/bin/pip install aiohttp
 cp .env.example .env
 ./.venv/bin/python server.py      # then open http://127.0.0.1:7777

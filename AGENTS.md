@@ -13,7 +13,7 @@ explain each in one plain sentence, and only stop for things they must do by han
   Node.js is needed for Gemini/Codex (`brew install node` on macOS). Ask which one they have; install just that one.
 
 ## Install
-1. `git clone <this repo URL> bugcity && cd bugcity`
+1. `git clone https://github.com/EricCartman-2017/bugcity bugcity && cd bugcity`
 2. `python3 -m venv .venv && ./.venv/bin/pip install aiohttp`
 3. `cp .env.example .env` (leave values blank unless the person gives you a key; let them paste it in themselves).
 4. Pick models in bots.json → "models" to match the AI they have:
