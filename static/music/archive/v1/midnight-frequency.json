@@ -1,0 +1,244 @@
+{
+ "id": "midnight-frequency",
+ "title": "Midnight Frequency",
+ "collection": "weather",
+ "version": 1,
+ "original": true,
+ "weather": [
+  "night"
+ ],
+ "place": "outside",
+ "bpm": 94,
+ "key": {
+  "tonic": "Db",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.35,
+ "mood": [
+  "intimate",
+  "nostalgic",
+  "nocturnal"
+ ],
+ "character": "Night in the city, tuned to the Something About Us frequency: Rhodes, vinyl and a robot voice close to the mic.",
+ "progressions": {
+  "A": [
+   "IVmaj9",
+   "iiim7",
+   "vim9",
+   "Imaj9"
+  ],
+  "B": [
+   "iim9",
+   "V9sus",
+   "iiim7",
+   "vim9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "9:6 12:2 16:8",
+   "14:8 11:4 7:4",
+   "12:6 9:2 7:8",
+   "11:12 r:4"
+  ],
+  "A2": [
+   "16:4 19:4 21:8",
+   "19:8 16:4 14:4",
+   "21:6 19:2 16:8",
+   "12:16"
+  ],
+  "B": [
+   "14:8 17:4 21:4",
+   "19:12 17:4",
+   "16:6 14:2 11:4 7:4",
+   "9:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A2"
+   ],
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.15,
+   "k": "x.........x..o..",
+   "s": "....x.......x...",
+   "h": "x.o.xoo.x.o.xoo.",
+   "oh": "..............o.",
+   "p": "",
+   "sh": "",
+   "groove": "night"
+  },
+  "bass": {
+   "inst": "round",
+   "pat": [
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     1,
+     12
+    ],
+    [
+     6,
+     2,
+     0
+    ],
+    [
+     8,
+     3,
+     7
+    ],
+    [
+     11,
+     2,
+     0
+    ],
+    [
+     14,
+     2,
+     10
+    ]
+   ],
+   "line": "soul"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "robot"
+  },
+  "texture": {
+   "type": "vinyl",
+   "level": 0.5
+  }
+ },
+ "parents": [],
+ "created": 1796083824,
+ "bars_total": 36,
+ "duration_sec": 91.9,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "robot",
+  "texture": "vinyl"
+ }
+}

@@ -1,0 +1,37 @@
+# secrets
+.env
+*.key
+*_key.txt
+# local state and logs (made at run time)
+.venv/
+__pycache__/
+*.pyc
+.history/
+*.log
+chat.json
+hook.sh
+claude-settings.json
+paperbot_autostart_state.json
+hub/models.json
+hub/posts.json
+hub/jobs.json
+hub/post_state.json
+hub/ledger_day.json
+hub/work/*
+architect/*.json
+architect/changelog/*
+leader/*
+news/*.json
+news/*.jsonl
+news/briefs/*
+bugs/*
+tv/bars/*
+music/state.json
+music/mix.json
+music/*.log
+music/scenes/*
+music/history/*
+coach/robinhood/
+paper/
+!**/.gitkeep
+.DS_Store

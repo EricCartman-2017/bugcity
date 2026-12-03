@@ -1,0 +1,196 @@
+{
+ "id": "thunder-relay",
+ "title": "Thunder Relay",
+ "collection": "weather",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "storm"
+ ],
+ "place": "outside",
+ "bpm": 96,
+ "key": {
+  "tonic": "C",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.6,
+ "mood": [
+  "dark",
+  "dramatic",
+  "cinematic"
+ ],
+ "character": "Deep sub bass, big rooms and toms; lightning relayed from tower to tower.",
+ "progressions": {
+  "A": [
+   "im9",
+   "bVImaj9",
+   "ivm9",
+   "V7"
+  ],
+  "B": [
+   "bIIImaj9",
+   "bVII9sus",
+   "ivm9",
+   "V7"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "7:8 3:4 2:4",
+   "8:12 r:4",
+   "12:6 10:2 8:8",
+   "11:12 r:4"
+  ],
+  "A2": [
+   "15:8 14:4 12:4",
+   "15:6 12:2 8:8",
+   "17:8 15:4 12:4",
+   "14:16"
+  ],
+  "B": [
+   "10:8 14:4 15:4",
+   "17:12 15:4",
+   "20:6 19:2 17:4 15:4",
+   "11:8 14:8"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.7,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "rise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "drums": 0.5,
+    "counter": 0,
+    "riff": 0.7
+   }
+  },
+  {
+   "sec": "open",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.5
+   }
+  },
+  {
+   "sec": "peak",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.5,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "deep",
+   "swing": 0.08,
+   "k": "x..x....x.x.....",
+   "s": "........x.......",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "",
+   "p": "",
+   "sh": "",
+   "groove": "storm",
+   "c": "",
+   "t": "",
+   "pump": 0
+  },
+  "bass": {
+   "inst": "sub",
+   "notes": "1 . 1 . 1 . 1 . 1 . 1 . 1 . a .",
+   "line": "pulse"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      8,
+      1
+     ],
+     [
+      8,
+      8,
+      0.8
+     ]
+    ]
+   ],
+   "style": "half"
+  },
+  "pad": {
+   "inst": "dark"
+  },
+  "lead": {
+   "inst": "synth"
+  },
+  "texture": {
+   "type": "storm",
+   "level": 0.7
+  },
+  "riff": {
+   "inst": "harpsi",
+   "pat": "8 5 8 3 8 5 8 3 8 5 8 3 8 5 8 7",
+   "hook": "pedal",
+   "oct": 0
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 32,
+ "duration_sec": 80.0,
+ "instrumentation": {
+  "drums": "deep",
+  "bass": "sub",
+  "chords": "rhodes",
+  "pad": "dark",
+  "lead": "synth",
+  "texture": "storm",
+  "riff": "harpsi"
+ }
+}

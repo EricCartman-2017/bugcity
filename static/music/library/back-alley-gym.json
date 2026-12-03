@@ -1,0 +1,231 @@
+{
+ "id": "back-alley-gym",
+ "title": "Back Alley Gym",
+ "collection": "underdog",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "cloudy",
+  "rain"
+ ],
+ "place": "any",
+ "bpm": 84,
+ "key": {
+  "tonic": "Ab",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.4,
+ "mood": [
+  "dusty",
+  "warm",
+  "reflective"
+ ],
+ "character": "Lazy, heavily swung drums and a Rhodes loop; cooling down after the fight, rain on the gym window.",
+ "progressions": {
+  "A": [
+   "iim9",
+   "V9sus",
+   "Imaj9",
+   "vim9"
+  ],
+  "B": [
+   "IVmaj9",
+   "iiim7",
+   "vim9",
+   "V9sus"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "21:6 r:2 17:2 14:6",
+   "19:4 17:4 14:8",
+   "16:6 r:2 23:8",
+   "21:12 r:4"
+  ],
+  "A2": [
+   "24:4 21:4 17:4 14:4",
+   "19:6 21:2 24:8",
+   "23:4 19:4 16:8",
+   "r:4 19:4 21:8"
+  ],
+  "B": [
+   "17:8 21:4 24:4",
+   "26:12 r:4",
+   "24:6 23:2 21:4 19:4",
+   "17:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "dusty",
+   "swing": 0.24,
+   "k": "x......x..x.....",
+   "s": "....x.......x...",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "",
+   "p": "",
+   "sh": "..o...o...o...o.",
+   "groove": "dustylazy",
+   "c": "",
+   "t": "",
+   "pump": 0
+  },
+  "bass": {
+   "inst": "upright",
+   "notes": "1 - - 8' . . 1 - 5 - . 1' . . 7 -",
+   "line": "soul"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "lead": {
+   "inst": "horn"
+  },
+  "texture": {
+   "type": "vinyl",
+   "level": 0.6
+  },
+  "texture2": {
+   "type": "tape",
+   "level": 0.4
+  },
+  "riff": {
+   "inst": "rhodes",
+   "pat": ". . 10 . 8 . 5 - . . 8 7 5 . 3 -",
+   "hook": "lick",
+   "oct": 0
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 36,
+ "duration_sec": 102.9,
+ "instrumentation": {
+  "drums": "dusty",
+  "bass": "upright",
+  "chords": "rhodes",
+  "lead": "horn",
+  "texture": "vinyl",
+  "texture2": "tape",
+  "riff": "rhodes"
+ }
+}

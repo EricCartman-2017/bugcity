@@ -1,0 +1,537 @@
+{
+ "tracks": [
+  {
+   "id": "back-alley-gym",
+   "title": "Back Alley Gym",
+   "collection": "underdog",
+   "weather": [
+    "cloudy",
+    "rain"
+   ],
+   "place": "any",
+   "bpm": 84,
+   "key": {
+    "tonic": "Ab",
+    "mode": "major"
+   },
+   "energy": 0.4,
+   "mood": [
+    "dusty",
+    "warm",
+    "reflective"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 102.9,
+   "file": "back-alley-gym.json"
+  },
+  {
+   "id": "circuit-heart",
+   "title": "Circuit Heart",
+   "collection": "love-in-the-machine",
+   "weather": null,
+   "place": "inside",
+   "bpm": 108,
+   "key": {
+    "tonic": "F",
+    "mode": "minor"
+   },
+   "energy": 0.7,
+   "mood": [
+    "robotic",
+    "tender",
+    "longing"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 80.0,
+   "file": "circuit-heart.json"
+  },
+  {
+   "id": "diamond-tide",
+   "title": "Diamond Tide",
+   "collection": "velvet",
+   "weather": null,
+   "place": "any",
+   "bpm": 96,
+   "key": {
+    "tonic": "A",
+    "mode": "minor"
+   },
+   "energy": 0.4,
+   "mood": [
+    "smooth",
+    "longing",
+    "warm"
+   ],
+   "parents": [],
+   "created": 1796086483,
+   "duration_sec": 90.0,
+   "file": "diamond-tide.json"
+  },
+  {
+   "id": "final-broadcast",
+   "title": "Final Broadcast",
+   "collection": "last-transmission",
+   "weather": [
+    "night"
+   ],
+   "place": "any",
+   "bpm": 84,
+   "key": {
+    "tonic": "A",
+    "mode": "minor"
+   },
+   "energy": 0.2,
+   "mood": [
+    "melancholic",
+    "distant",
+    "closing"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 68.6,
+   "file": "final-broadcast.json"
+  },
+  {
+   "id": "fog-lamp",
+   "title": "Fog Lamp",
+   "collection": "weather",
+   "weather": [
+    "fog"
+   ],
+   "place": "outside",
+   "bpm": 84,
+   "key": {
+    "tonic": "B",
+    "mode": "phrygian"
+   },
+   "energy": 0.25,
+   "mood": [
+    "mysterious",
+    "hazy",
+    "distant"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 68.6,
+   "file": "fog-lamp.json"
+  },
+  {
+   "id": "golden-hour-circuit",
+   "title": "Golden Hour Circuit",
+   "collection": "weather",
+   "weather": [
+    "golden"
+   ],
+   "place": "outside",
+   "bpm": 96,
+   "key": {
+    "tonic": "Ab",
+    "mode": "major"
+   },
+   "energy": 0.5,
+   "mood": [
+    "warm",
+    "emotional",
+    "cinematic"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 80.0,
+   "file": "golden-hour-circuit.json"
+  },
+  {
+   "id": "grey-satellite",
+   "title": "Grey Satellite",
+   "collection": "weather",
+   "weather": [
+    "cloudy"
+   ],
+   "place": "outside",
+   "bpm": 92,
+   "key": {
+    "tonic": "E",
+    "mode": "dorian"
+   },
+   "energy": 0.4,
+   "mood": [
+    "mellow",
+    "overcast",
+    "wistful"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 62.6,
+   "file": "grey-satellite.json"
+  },
+  {
+   "id": "iron-ring",
+   "title": "Iron Ring",
+   "collection": "underdog",
+   "weather": null,
+   "place": "inside",
+   "bpm": 92,
+   "key": {
+    "tonic": "G",
+    "mode": "minor"
+   },
+   "energy": 0.8,
+   "mood": [
+    "gritty",
+    "determined",
+    "soulful"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 93.9,
+   "file": "iron-ring.json"
+  },
+  {
+   "id": "kite-wire",
+   "title": "Kite Wire",
+   "collection": "weather",
+   "weather": [
+    "windy"
+   ],
+   "place": "outside",
+   "bpm": 100,
+   "key": {
+    "tonic": "A",
+    "mode": "dorian"
+   },
+   "energy": 0.55,
+   "mood": [
+    "airy",
+    "flowing",
+    "restless"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 86.4,
+   "file": "kite-wire.json"
+  },
+  {
+   "id": "midnight-frequency",
+   "title": "Midnight Frequency",
+   "collection": "weather",
+   "weather": [
+    "night"
+   ],
+   "place": "outside",
+   "bpm": 94,
+   "key": {
+    "tonic": "Db",
+    "mode": "major"
+   },
+   "energy": 0.35,
+   "mood": [
+    "intimate",
+    "nostalgic",
+    "nocturnal"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 91.9,
+   "file": "midnight-frequency.json"
+  },
+  {
+   "id": "polaroid-static",
+   "title": "Polaroid Static",
+   "collection": "digital-memories",
+   "weather": null,
+   "place": "inside",
+   "bpm": 96,
+   "key": {
+    "tonic": "D",
+    "mode": "major"
+   },
+   "energy": 0.4,
+   "mood": [
+    "dreamy",
+    "fragmented",
+    "nostalgic"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 60.0,
+   "file": "polaroid-static.json"
+  },
+  {
+   "id": "quiet-equation",
+   "title": "Quiet Equation",
+   "collection": "something-about-us",
+   "weather": [
+    "night"
+   ],
+   "place": "any",
+   "bpm": 100,
+   "key": {
+    "tonic": "E",
+    "mode": "minor"
+   },
+   "energy": 0.45,
+   "mood": [
+    "melancholic",
+    "hypnotic",
+    "beautiful"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 115.2,
+   "file": "quiet-equation.json"
+  },
+  {
+   "id": "silk-signal",
+   "title": "Silk Signal",
+   "collection": "velvet",
+   "weather": null,
+   "place": "any",
+   "bpm": 100,
+   "key": {
+    "tonic": "G",
+    "mode": "minor"
+   },
+   "energy": 0.5,
+   "mood": [
+    "smooth",
+    "grooving",
+    "cool"
+   ],
+   "parents": [],
+   "created": 1796086483,
+   "duration_sec": 86.4,
+   "file": "silk-signal.json"
+  },
+  {
+   "id": "skyline-drift",
+   "title": "Skyline Drift",
+   "collection": "beyond-the-lights",
+   "weather": null,
+   "place": "inside",
+   "bpm": 104,
+   "key": {
+    "tonic": "Bb",
+    "mode": "major"
+   },
+   "energy": 0.75,
+   "mood": [
+    "cinematic",
+    "expansive",
+    "hopeful"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 73.8,
+   "file": "skyline-drift.json"
+  },
+  {
+   "id": "slow-coast",
+   "title": "Slow Coast",
+   "collection": "velvet",
+   "weather": null,
+   "place": "any",
+   "bpm": 86,
+   "key": {
+    "tonic": "Db",
+    "mode": "major"
+   },
+   "energy": 0.3,
+   "mood": [
+    "calm",
+    "golden",
+    "intimate"
+   ],
+   "parents": [],
+   "created": 1796086483,
+   "duration_sec": 67.0,
+   "file": "slow-coast.json"
+  },
+  {
+   "id": "snowfall-protocol",
+   "title": "Snowfall Protocol",
+   "collection": "weather",
+   "weather": [
+    "snow"
+   ],
+   "place": "outside",
+   "bpm": 80,
+   "key": {
+    "tonic": "E",
+    "mode": "major"
+   },
+   "energy": 0.2,
+   "mood": [
+    "peaceful",
+    "spacious",
+    "cold"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 72.0,
+   "file": "snowfall-protocol.json"
+  },
+  {
+   "id": "sunlit-antenna",
+   "title": "Sunlit Antenna",
+   "collection": "weather",
+   "weather": [
+    "sunny"
+   ],
+   "place": "outside",
+   "bpm": 104,
+   "key": {
+    "tonic": "G",
+    "mode": "major"
+   },
+   "energy": 0.65,
+   "mood": [
+    "warm",
+    "uplifting",
+    "bright"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 83.1,
+   "file": "sunlit-antenna.json"
+  },
+  {
+   "id": "three-am-streetlight",
+   "title": "Three A.M. Streetlight",
+   "collection": "after-hours",
+   "weather": null,
+   "place": "inside",
+   "bpm": 88,
+   "key": {
+    "tonic": "C",
+    "mode": "minor"
+   },
+   "energy": 0.3,
+   "mood": [
+    "nocturnal",
+    "lonely",
+    "smoky"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 98.2,
+   "file": "three-am-streetlight.json"
+  },
+  {
+   "id": "thunder-relay",
+   "title": "Thunder Relay",
+   "collection": "weather",
+   "weather": [
+    "storm"
+   ],
+   "place": "outside",
+   "bpm": 96,
+   "key": {
+    "tonic": "C",
+    "mode": "minor"
+   },
+   "energy": 0.6,
+   "mood": [
+    "dark",
+    "dramatic",
+    "cinematic"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 80.0,
+   "file": "thunder-relay.json"
+  },
+  {
+   "id": "umbrella-static",
+   "title": "Umbrella Static",
+   "collection": "weather",
+   "weather": [
+    "rain"
+   ],
+   "place": "outside",
+   "bpm": 96,
+   "key": {
+    "tonic": "F",
+    "mode": "major"
+   },
+   "energy": 0.45,
+   "mood": [
+    "cosy",
+    "grooving",
+    "rainy"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 90.0,
+   "file": "umbrella-static.json"
+  },
+  {
+   "id": "velvet-hour",
+   "title": "Velvet Hour",
+   "collection": "velvet",
+   "weather": null,
+   "place": "any",
+   "bpm": 94,
+   "key": {
+    "tonic": "C#",
+    "mode": "dorian"
+   },
+   "energy": 0.35,
+   "mood": [
+    "smooth",
+    "sensual",
+    "late-night"
+   ],
+   "parents": [],
+   "created": 1796086483,
+   "duration_sec": 91.9,
+   "file": "velvet-hour.json"
+  },
+  {
+   "id": "warm-signal",
+   "title": "Warm Signal",
+   "collection": "something-about-us",
+   "weather": null,
+   "place": "inside",
+   "bpm": 100,
+   "key": {
+    "tonic": "Eb",
+    "mode": "major"
+   },
+   "energy": 0.5,
+   "mood": [
+    "warm",
+    "intimate",
+    "nostalgic"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 76.8,
+   "file": "warm-signal.json"
+  },
+  {
+   "id": "window-rain",
+   "title": "Window Rain",
+   "collection": "weather",
+   "weather": [
+    "rain"
+   ],
+   "place": "outside",
+   "bpm": 90,
+   "key": {
+    "tonic": "D",
+    "mode": "minor"
+   },
+   "energy": 0.35,
+   "mood": [
+    "intimate",
+    "reflective",
+    "tender"
+   ],
+   "parents": [],
+   "created": 1796085578,
+   "duration_sec": 96.0,
+   "file": "window-rain.json"
+  }
+ ]
+}

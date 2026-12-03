@@ -1,0 +1,180 @@
+{
+ "id": "snowfall-protocol",
+ "title": "Snowfall Protocol",
+ "collection": "weather",
+ "version": 1,
+ "original": true,
+ "weather": [
+  "snow"
+ ],
+ "place": "outside",
+ "bpm": 80,
+ "key": {
+  "tonic": "E",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.2,
+ "mood": [
+  "peaceful",
+  "spacious",
+  "cold"
+ ],
+ "character": "Soft bell-piano notes falling one at a time into a lot of white space.",
+ "progressions": {
+  "A": [
+   "Imaj9",
+   "vim9",
+   "IVmaj9",
+   "V9sus"
+  ],
+  "B": [
+   "vim9",
+   "IVmaj9",
+   "Imaj9",
+   "V9sus"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "r:4 7:4 11:8",
+   "12:8 r:8",
+   "r:4 9:4 16:8",
+   "14:16"
+  ],
+  "A2": [
+   "19:4 r:4 16:8",
+   "16:4 r:4 12:8",
+   "21:8 r:4 16:4",
+   "14:16"
+  ],
+  "B": [
+   "16:8 r:4 11:4",
+   "21:12 r:4",
+   "19:6 r:2 16:8",
+   "17:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 4,
+   "mel": [
+    "B"
+   ],
+   "lv": {
+    "pad": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.4
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "brush",
+   "swing": 0.1,
+   "k": "",
+   "s": "",
+   "h": "",
+   "oh": "",
+   "p": "",
+   "sh": "..o...o...o...o.",
+   "groove": "snow"
+  },
+  "bass": {
+   "inst": "round",
+   "pat": [
+    [
+     0,
+     14,
+     0
+    ]
+   ],
+   "line": "hold"
+  },
+  "chords": {
+   "inst": "glass",
+   "comp": [
+    [
+     [
+      0,
+      12,
+      0.8
+     ]
+    ],
+    [
+     [
+      4,
+      12,
+      0.7
+     ]
+    ]
+   ],
+   "style": "float"
+  },
+  "pad": {
+   "inst": "air"
+  },
+  "lead": {
+   "inst": "glass"
+  },
+  "texture": {
+   "type": "snow",
+   "level": 0.6
+  }
+ },
+ "parents": [],
+ "created": 1796083824,
+ "bars_total": 24,
+ "duration_sec": 72.0,
+ "instrumentation": {
+  "drums": "brush",
+  "bass": "round",
+  "chords": "glass",
+  "pad": "air",
+  "lead": "glass",
+  "texture": "snow"
+ }
+}

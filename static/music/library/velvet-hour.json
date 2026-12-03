@@ -1,0 +1,227 @@
+{
+ "id": "velvet-hour",
+ "title": "Velvet Hour",
+ "collection": "velvet",
+ "version": 1,
+ "original": true,
+ "weather": null,
+ "place": "any",
+ "bpm": 94,
+ "key": {
+  "tonic": "C#",
+  "mode": "dorian"
+ },
+ "timeSig": "4/4",
+ "energy": 0.35,
+ "mood": [
+  "smooth",
+  "sensual",
+  "late-night"
+ ],
+ "character": "A two-chord quiet-storm vamp: soft rimshots, a deep round bass, muted guitar and a breathy sax line.",
+ "progressions": {
+  "A": [
+   "im9",
+   "IV9",
+   "im9",
+   "IV9"
+  ],
+  "B": [
+   "bIIImaj9",
+   "bVIImaj9",
+   "iim7",
+   "IV9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "r:2 14:2 15:4 r:2 12:2 10:4",
+   "r:2 15:2 17:2 15:2 12:8",
+   "r:4 19:4 17:2 15:2 14:4",
+   "21:8 r:4 19:4"
+  ],
+  "A2": [
+   "r:2 24:2 22:4 r:2 19:2 15:4",
+   "21:4 19:4 17:8",
+   "r:4 15:2 14:2 12:4 10:4",
+   "12:12 r:4"
+  ],
+  "B": [
+   "15:8 19:4 22:4",
+   "21:12 r:4",
+   "17:6 21:2 14:8",
+   "15:4 17:4 21:8"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.14,
+   "k": "x.......x..x....",
+   "s": "",
+   "h": "",
+   "oh": "",
+   "p": "....x.......x...",
+   "sh": "..o...o...o...o.",
+   "groove": "sade",
+   "c": "",
+   "t": "",
+   "pump": 0
+  },
+  "bass": {
+   "inst": "round",
+   "notes": "1 - - . . 5 - 1' . . 7 - 8 . a .",
+   "line": "sade"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "pad": {
+   "inst": "synthstr"
+  },
+  "lead": {
+   "inst": "sax"
+  },
+  "texture": {
+   "type": "vinyl",
+   "level": 0.2
+  },
+  "riff": {
+   "inst": "guitar",
+   "pat": ". 10' . 8' . . 10' . . 5' . . 8 . . .",
+   "hook": "lick2",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796086483,
+ "bars_total": 36,
+ "duration_sec": 91.9,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "synthstr",
+  "lead": "sax",
+  "texture": "vinyl",
+  "riff": "guitar"
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "BUGWORKS music.json (edited only by the DJ agent). Shared grid = bpm/root/crush/filter/breakdown; every building has its OWN song under songs.",
+ "type": "object",
+ "required": [
+  "name",
+  "bpm",
+  "root",
+  "crush",
+  "filter",
+  "breakdown",
+  "songs"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "name": {
+   "type": "string",
+   "minLength": 3,
+   "maxLength": 32,
+   "pattern": "^[A-Za-z0-9 '&.-]+$"
+  },
+  "bpm": {
+   "type": "integer",
+   "minimum": 110,
+   "maximum": 128
+  },
+  "root": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 11
+  },
+  "crush": {
+   "type": "integer",
+   "minimum": 8,
+   "maximum": 12
+  },
+  "filter": {
+   "type": "object",
+   "required": [
+    "closed",
+    "open",
+    "q",
+    "build_bars",
+    "sweep_bars"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "closed": {
+     "type": "number",
+     "minimum": 120,
+     "maximum": 600
+    },
+    "open": {
+     "type": "number",
+     "minimum": 2000,
+     "maximum": 9000
+    },
+    "q": {
+     "type": "number",
+     "minimum": 0.7,
+     "maximum": 10
+    },
+    "build_bars": {
+     "type": "integer",
+     "minimum": 2,
+     "maximum": 8
+    },
+    "sweep_bars": {
+     "type": "integer",
+     "minimum": 16,
+     "maximum": 128
+    }
+   }
+  },
+  "breakdown": {
+   "type": "object",
+   "required": [
+    "chance",
+    "bars"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "chance": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 0.3
+    },
+    "bars": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 4
+    }
+   }
+  },
+  "songs": {
+   "type": "object",
+   "required": [
+    "city",
+    "finance",
+    "lab",
+    "tower",
+    "workshop",
+    "hub",
+    "sky",
+    "park"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "city": {
+     "$ref": "#/definitions/building"
+    },
+    "finance": {
+     "$ref": "#/definitions/building"
+    },
+    "lab": {
+     "$ref": "#/definitions/building"
+    },
+    "tower": {
+     "$ref": "#/definitions/building"
+    },
+    "workshop": {
+     "$ref": "#/definitions/building"
+    },
+    "hub": {
+     "$ref": "#/definitions/building"
+    },
+    "sky": {
+     "$ref": "#/definitions/building"
+    },
+    "park": {
+     "$ref": "#/definitions/building"
+    },
+    "blues": {
+     "$ref": "#/definitions/building"
+    },
+    "guild": {
+     "$ref": "#/definitions/building"
+    }
+   }
+  }
+ },
+ "definitions": {
+  "building": {
+   "anyOf": [
+    {
+     "$ref": "#/definitions/song"
+    },
+    {
+     "$ref": "#/definitions/modes"
+    }
+   ]
+  },
+  "modes": {
+   "type": "object",
+   "required": [
+    "idle",
+    "working"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "idle": {
+     "$ref": "#/definitions/song"
+    },
+    "working": {
+     "$ref": "#/definitions/song"
+    }
+   }
+  },
+  "range2": {
+   "type": "array",
+   "minItems": 2,
+   "maxItems": 2,
+   "items": {
+    "type": "integer",
+    "minimum": 5,
+    "maximum": 120
+   }
+  },
+  "chord": {
+   "type": "object",
+   "required": [
+    "r",
+    "q"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "r": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 11
+    },
+    "q": {
+     "enum": [
+      "m7",
+      "maj7",
+      "7",
+      "m",
+      "maj",
+      "sus",
+      "m9",
+      "9",
+      "dim"
+     ]
+    }
+   }
+  },
+  "chords": {
+   "type": "array",
+   "minItems": 2,
+   "maxItems": 8,
+   "items": {
+    "$ref": "#/definitions/chord"
+   }
+  },
+  "song": {
+   "type": "object",
+   "required": [
+    "flavor",
+    "feel",
+    "progression",
+    "drums",
+    "fills",
+    "stabs",
+    "bass",
+    "lead",
+    "motif",
+    "inst"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "flavor": {
+     "enum": [
+      "laidback",
+      "cash",
+      "glass",
+      "sonar",
+      "bubble",
+      "club",
+      "park",
+      "sandbox",
+      "chip",
+      "blues",
+      "lofi"
+     ]
+    },
+    "feel": {
+     "type": "object",
+     "required": [
+      "time",
+      "swing",
+      "filter",
+      "drive",
+      "transpose",
+      "sidechain",
+      "level",
+      "scale"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "time": {
+       "enum": [
+        "half",
+        "normal",
+        "double"
+       ]
+      },
+      "swing": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 0.35
+      },
+      "shuffle": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "filter": {
+       "type": "number",
+       "minimum": 0.3,
+       "maximum": 1.6
+      },
+      "drive": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "transpose": {
+       "type": "integer",
+       "minimum": -5,
+       "maximum": 5
+      },
+      "sidechain": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 0.8
+      },
+      "level": {
+       "type": "number",
+       "minimum": 0.5,
+       "maximum": 1.3
+      },
+      "build_bars": {
+       "type": "integer",
+       "minimum": 2,
+       "maximum": 8
+      },
+      "rubato": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "gaps": {
+       "type": "object",
+       "required": [
+        "play",
+        "rest"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "play": {
+         "$ref": "#/definitions/range2"
+        },
+        "rest": {
+         "$ref": "#/definitions/range2"
+        }
+       }
+      },
+      "scale": {
+       "type": "array",
+       "minItems": 5,
+       "maxItems": 5,
+       "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 11
+       }
+      },
+      "mix": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "drums": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1.5
+        },
+        "bass": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1.5
+        },
+        "stab": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1.5
+        },
+        "lead": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1.5
+        },
+        "fx": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1.5
+        }
+       }
+      }
+     }
+    },
+    "progression": {
+     "type": "object",
+     "required": [
+      "a",
+      "b",
+      "alert"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "a": {
+       "$ref": "#/definitions/chords"
+      },
+      "b": {
+       "$ref": "#/definitions/chords"
+      },
+      "alert": {
+       "$ref": "#/definitions/chords"
+      }
+     }
+    },
+    "drums": {
+     "type": "object",
+     "required": [
+      "kick",
+      "clap",
+      "hat",
+      "hat2",
+      "perc"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "kick": {
+       "type": "string",
+       "pattern": "^[.xo]{16}$"
+      },
+      "clap": {
+       "type": "string",
+       "pattern": "^[.xo]{16}$"
+      },
+      "hat": {
+       "type": "string",
+       "pattern": "^[.xo]{16}$"
+      },
+      "hat2": {
+       "type": "string",
+       "pattern": "^[.xo]{16}$"
+      },
+      "perc": {
+       "type": "string",
+       "pattern": "^[.xo]{16}$"
+      }
+     }
+    },
+    "fills": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 6,
+     "items": {
+      "type": "string",
+      "pattern": "^[.kschtx]{16}$"
+     }
+    },
+    "stabs": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 6,
+     "items": {
+      "type": "string",
+      "pattern": "^[.xo]{16}$"
+     }
+    },
+    "bass": {
+     "type": "object",
+     "required": [
+      "wave",
+      "patterns"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "wave": {
+       "enum": [
+        "triangle",
+        "square",
+        "pulse25",
+        "pulse50"
+       ]
+      },
+      "patterns": {
+       "type": "array",
+       "minItems": 1,
+       "maxItems": 5,
+       "items": {
+        "type": "string",
+        "pattern": "^[.xofsgta]{16}$"
+       }
+      }
+     }
+    },
+    "lead": {
+     "type": "object",
+     "required": [
+      "voice",
+      "wave",
+      "vowels",
+      "phrases"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "voice": {
+       "enum": [
+        "robot",
+        "talkbox",
+        "musicbox",
+        "trumpet",
+        "vocoder",
+        "soft",
+        "marimba",
+        "chip",
+        "lofi"
+       ]
+      },
+      "wave": {
+       "enum": [
+        "square",
+        "pulse12",
+        "pulse25",
+        "pulse50",
+        "triangle"
+       ]
+      },
+      "vowels": {
+       "type": "array",
+       "minItems": 1,
+       "maxItems": 5,
+       "items": {
+        "enum": [
+         "a",
+         "e",
+         "i",
+         "o",
+         "u"
+        ]
+       }
+      },
+      "phrases": {
+       "type": "array",
+       "minItems": 1,
+       "maxItems": 6,
+       "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 4,
+        "items": {
+         "type": "string",
+         "pattern": "^[.0-9]{16}$"
+        }
+       }
+      }
+     }
+    },
+    "motif": {
+     "type": "object",
+     "required": [
+      "notes"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "notes": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 4,
+       "items": {
+        "type": "string",
+        "pattern": "^[.0-9]{16}$"
+       }
+      },
+      "variation": {
+       "type": "array",
+       "minItems": 2,
+       "maxItems": 4,
+       "items": {
+        "type": "string",
+        "pattern": "^[.0-9]{16}$"
+       }
+      }
+     }
+    },
+    "counter": {
+     "type": "object",
+     "required": [
+      "wave",
+      "phrases"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "wave": {
+       "enum": [
+        "square",
+        "pulse12",
+        "pulse25",
+        "pulse50"
+       ]
+      },
+      "phrases": {
+       "type": "array",
+       "minItems": 1,
+       "maxItems": 4,
+       "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 4,
+        "items": {
+         "type": "string",
+         "pattern": "^[.0-9]{16}$"
+        }
+       }
+      }
+     }
+    },
+    "inst": {
+     "type": "object",
+     "required": [
+      "stab",
+      "pad",
+      "pluck",
+      "kick"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "stab": {
+       "enum": [
+        "square",
+        "pulse12",
+        "pulse25",
+        "pulse50",
+        "triangle"
+       ]
+      },
+      "pad": {
+       "enum": [
+        "triangle",
+        "square",
+        "pulse50"
+       ]
+      },
+      "pluck": {
+       "enum": [
+        "square",
+        "pulse12",
+        "pulse25",
+        "pulse50"
+       ]
+      },
+      "kick": {
+       "enum": [
+        "triangle",
+        "noise"
+       ]
+      }
+     }
+    },
+    "floors": {
+     "type": "object",
+     "minProperties": 1,
+     "maxProperties": 4,
+     "propertyNames": {
+      "pattern": "^[a-z]{3,12}$"
+     },
+     "additionalProperties": {
+      "enum": [
+       "modem",
+       "ticker",
+       "swell"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

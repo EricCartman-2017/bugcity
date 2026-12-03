@@ -1,0 +1,12 @@
+# What you want (the Architect follows this; edit it any time to steer how your city grows)
+- Bugworks is a cyberpunk bug society: overly crowded, a mix of cool and not cool, strange megastructures (Blade Runner / Katana Zero mood). Nothing generic, cozy, brick or "just neon".
+- EVERYTHING must serve a purpose: no meaningless labels, tags, timers, placeholder screens or random decorations. If it does nothing, remove it.
+- Each building's shape shows its job (the big triangle = trading center). Windows and doors follow the building's shape.
+- Each room fits its bug's job, cyberpunk style (porthole windows, lofts, neon strips, pipes, clutter; see ROOMS_CYBERPUNK_STYLE.md). Personal touches only if the bug itself asked for them.
+- Bugs live their lives: they work at stations, go home to the Hive to sleep, wear clothes for the weather and their personality. Nobody sleeps on a work floor.
+- Visible activity: You want to SEE things being worked on and improved (the Architect, the Builder, the DJ, the construction ants).
+- Music: calm and pleasant (Terraria-calm), soft instruments, one change at a time, matched to each room. Nothing harsh, no random style jumps.
+- Motion and flashing: slow and smooth, never fast flicker. Ads in the city are fun, animated, looping pictures, not just words.
+- Readable UI: titles and text never covered or clipped; English only; short plain words.
+- Automate: do the work and report; only ask the owner when it truly needs them. Updates open by themselves when done.
+- Efficient and safe: fewer errors, fewer wasted model calls, no crashes. Never touch trading logic, keys, credentials or webhooks, and never delete files.

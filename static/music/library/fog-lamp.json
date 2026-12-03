@@ -1,0 +1,184 @@
+{
+ "id": "fog-lamp",
+ "title": "Fog Lamp",
+ "collection": "weather",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "fog"
+ ],
+ "place": "outside",
+ "bpm": 84,
+ "key": {
+  "tonic": "B",
+  "mode": "phrygian"
+ },
+ "timeSig": "4/4",
+ "energy": 0.25,
+ "mood": [
+  "mysterious",
+  "hazy",
+  "distant"
+ ],
+ "character": "A slow pulse and a melody heard through fog; streetlamps as soft circles of light.",
+ "progressions": {
+  "A": [
+   "im7",
+   "bIImaj7",
+   "bVImaj7",
+   "bVIIsus2"
+  ],
+  "B": [
+   "ivm7",
+   "bIIImaj7",
+   "bIImaj7",
+   "im7"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "15:8 r:4 10:4",
+   "12:12 r:4",
+   "15:6 r:2 19:8",
+   "17:16"
+  ],
+  "A2": [
+   "19:8 r:4 17:4",
+   "20:12 r:4",
+   "22:6 r:2 19:8",
+   "17:16"
+  ],
+  "B": [
+   "15:8 r:4 12:4",
+   "19:12 r:4",
+   "17:8 19:4 20:4",
+   "15:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.55
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 4,
+   "mel": [
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A"
+   ],
+   "lv": {
+    "riff": 0.8
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.4,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.1,
+   "k": "x.......x.......",
+   "s": "",
+   "h": "",
+   "oh": "",
+   "p": "...........o....",
+   "sh": "",
+   "groove": "fog",
+   "c": "",
+   "t": "",
+   "pump": 0
+  },
+  "bass": {
+   "inst": "sub",
+   "notes": "1 - - - - - - - - - - - - - a -",
+   "line": "hold"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      16,
+      0.9
+     ]
+    ]
+   ],
+   "style": "whole"
+  },
+  "pad": {
+   "inst": "dark"
+  },
+  "lead": {
+   "inst": "robot"
+  },
+  "texture": {
+   "type": "fog",
+   "level": 0.7
+  },
+  "riff": {
+   "inst": "glass",
+   "pat": "8 . . . 5 . . . 10 . . . 7 . . .",
+   "hook": "drip",
+   "oct": 0
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 24,
+ "duration_sec": 68.6,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "sub",
+  "chords": "rhodes",
+  "pad": "dark",
+  "lead": "robot",
+  "texture": "fog",
+  "riff": "glass"
+ }
+}

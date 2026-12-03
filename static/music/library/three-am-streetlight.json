@@ -1,0 +1,212 @@
+{
+ "id": "three-am-streetlight",
+ "title": "Three A.M. Streetlight",
+ "collection": "after-hours",
+ "version": 2,
+ "original": true,
+ "weather": null,
+ "place": "inside",
+ "bpm": 88,
+ "key": {
+  "tonic": "C",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.3,
+ "mood": [
+  "nocturnal",
+  "lonely",
+  "smoky"
+ ],
+ "character": "Slow half-time drums under a sodium streetlight; a warm synth lead that takes its time.",
+ "progressions": {
+  "A": [
+   "im9",
+   "ivm9",
+   "bVImaj9",
+   "bVII9sus"
+  ],
+  "B": [
+   "bIIImaj9",
+   "bVImaj9",
+   "ivm9",
+   "V7"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "15:8 14:4 10:4",
+   "12:12 r:4",
+   "8:6 10:2 12:8",
+   "17:12 r:4"
+  ],
+  "A2": [
+   "15:6 17:2 19:8",
+   "20:8 19:4 15:4",
+   "17:6 15:2 12:8",
+   "10:16"
+  ],
+  "B": [
+   "14:8 15:4 19:4",
+   "20:12 19:4",
+   "17:8 15:4 12:4",
+   "11:8 14:8"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.16,
+   "k": "x.........x.....",
+   "s": "........x.......",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "",
+   "p": "...o.......o....",
+   "sh": "",
+   "groove": "halftime",
+   "c": "",
+   "t": "",
+   "pump": 0.1
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 - - - - - 5 - 8 - - - 7 - 5 -",
+   "line": "glide"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      12,
+      0.8
+     ]
+    ],
+    [
+     [
+      4,
+      12,
+      0.7
+     ]
+    ]
+   ],
+   "style": "float"
+  },
+  "pad": {
+   "inst": "synthstr"
+  },
+  "lead": {
+   "inst": "synth"
+  },
+  "texture": {
+   "type": "vinyl",
+   "level": 0.45
+  },
+  "texture2": {
+   "type": "air",
+   "level": 0.3
+  },
+  "riff": {
+   "inst": "rhodes",
+   "pat": "1 - 5 - 8 - 5 - 3 - 5 - 7 - 5 -",
+   "hook": "digital",
+   "oct": 0
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 36,
+ "duration_sec": 98.2,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "moog",
+  "chords": "rhodes",
+  "pad": "synthstr",
+  "lead": "synth",
+  "texture": "vinyl",
+  "texture2": "air",
+  "riff": "rhodes"
+ }
+}

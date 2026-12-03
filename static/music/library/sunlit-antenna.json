@@ -1,0 +1,235 @@
+{
+ "id": "sunlit-antenna",
+ "title": "Sunlit Antenna",
+ "collection": "weather",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "sunny"
+ ],
+ "place": "outside",
+ "bpm": 104,
+ "key": {
+  "tonic": "G",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.65,
+ "mood": [
+  "warm",
+  "uplifting",
+  "bright"
+ ],
+ "character": "Sun on the rooftops: plucked arpeggios, a soft lead and birds on the wires.",
+ "progressions": {
+  "A": [
+   "Imaj9",
+   "iiim7",
+   "IVmaj9",
+   "V9sus"
+  ],
+  "B": [
+   "vim9",
+   "IVmaj9",
+   "iim9",
+   "V9sus"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "16:6 19:2 23:8",
+   "21:8 19:4 16:4",
+   "19:6 21:2 24:8",
+   "26:12 r:4"
+  ],
+  "A2": [
+   "28:4 26:4 23:4 19:4",
+   "26:8 23:4 21:4",
+   "24:6 23:2 19:8",
+   "21:16"
+  ],
+  "B": [
+   "19:8 23:4 28:4",
+   "26:12 24:4",
+   "24:6 21:2 19:4 16:4",
+   "19:8 21:8"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.08,
+   "k": "x.....x...x.....",
+   "s": "....x.......x...",
+   "h": "x.x.x.x.x.x.x.x.",
+   "oh": "..............o.",
+   "p": "",
+   "sh": "",
+   "groove": "sunny",
+   "c": "",
+   "t": "..o...o...o...o.",
+   "pump": 0.2
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 - - 8' . 1 - 5 . . 7 - 5 . a -",
+   "line": "sau"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "pad": {
+   "inst": "air"
+  },
+  "lead": {
+   "inst": "synth"
+  },
+  "counter": {
+   "inst": "pluck",
+   "rate": 8,
+   "pat": "up"
+  },
+  "texture": {
+   "type": "birds",
+   "level": 0.5
+  },
+  "riff": {
+   "inst": "pluck",
+   "pat": "1 - 5 - 8 - 5 - 3 - 5 - 7 - 5 -",
+   "hook": "digital",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 36,
+ "duration_sec": 83.1,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "moog",
+  "chords": "rhodes",
+  "pad": "air",
+  "lead": "synth",
+  "counter": "pluck",
+  "texture": "birds",
+  "riff": "pluck"
+ }
+}

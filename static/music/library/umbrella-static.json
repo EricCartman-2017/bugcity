@@ -1,0 +1,246 @@
+{
+ "id": "umbrella-static",
+ "title": "Umbrella Static",
+ "collection": "weather",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "rain"
+ ],
+ "place": "outside",
+ "bpm": 96,
+ "key": {
+  "tonic": "F",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.45,
+ "mood": [
+  "cosy",
+  "grooving",
+  "rainy"
+ ],
+ "character": "A head-nodding rain groove: plucks like drops on an umbrella, vinyl and rain mixed together.",
+ "progressions": {
+  "A": [
+   "Imaj9",
+   "vim9",
+   "iim9",
+   "V9sus"
+  ],
+  "B": [
+   "IVmaj9",
+   "iiim7",
+   "iim9",
+   "V9sus"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "7:4 11:4 14:8",
+   "12:8 9:4 7:4",
+   "14:6 17:2 21:8",
+   "19:12 r:4"
+  ],
+  "A2": [
+   "16:4 14:4 12:4 11:4",
+   "21:8 19:4 16:4",
+   "17:6 16:2 14:8",
+   "12:16"
+  ],
+  "B": [
+   "16:8 17:4 21:4",
+   "19:12 16:4",
+   "17:6 16:2 14:4 12:4",
+   "14:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.14,
+   "k": "x.........x..o..",
+   "s": "....x.......x...",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "..............x.",
+   "p": "",
+   "sh": "",
+   "groove": "soul",
+   "c": "............x...",
+   "t": "",
+   "pump": 0.2
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 - . 1' . 8 - . 5 . 7 . 8 . a .",
+   "line": "funk"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      3,
+      1
+     ],
+     [
+      3,
+      2,
+      0.6
+     ],
+     [
+      8,
+      2,
+      0.9
+     ],
+     [
+      11,
+      3,
+      0.7
+     ]
+    ],
+    [
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      6,
+      2,
+      0.7
+     ],
+     [
+      8,
+      3,
+      0.9
+     ],
+     [
+      14,
+      2,
+      0.6
+     ]
+    ]
+   ],
+   "style": "chops"
+  },
+  "lead": {
+   "inst": "pluck"
+  },
+  "counter": {
+   "inst": "pluck",
+   "rate": 8,
+   "pat": "updown"
+  },
+  "texture": {
+   "type": "rain",
+   "level": 0.5
+  },
+  "texture2": {
+   "type": "vinyl",
+   "level": 0.4
+  },
+  "riff": {
+   "inst": "guitar",
+   "pat": "5 . 8 . 7 . 5 3 . 5 . 8 - - . .",
+   "hook": "hook",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 36,
+ "duration_sec": 90.0,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "moog",
+  "chords": "rhodes",
+  "lead": "pluck",
+  "counter": "pluck",
+  "texture": "rain",
+  "texture2": "vinyl",
+  "riff": "guitar"
+ }
+}

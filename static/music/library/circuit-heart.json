@@ -1,0 +1,221 @@
+{
+ "id": "circuit-heart",
+ "title": "Circuit Heart",
+ "collection": "love-in-the-machine",
+ "version": 2,
+ "original": true,
+ "weather": null,
+ "place": "inside",
+ "bpm": 108,
+ "key": {
+  "tonic": "F",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.7,
+ "mood": [
+  "robotic",
+  "tender",
+  "longing"
+ ],
+ "character": "A vocoder voice and square-wave arpeggios trying to say something human.",
+ "progressions": {
+  "A": [
+   "im9",
+   "bVImaj9",
+   "bIIImaj9",
+   "bVII9sus"
+  ],
+  "B": [
+   "ivm9",
+   "bVII9sus",
+   "bIIImaj9",
+   "bVImaj9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "7:4 10:4 12:4 15:4",
+   "15:8 12:4 10:4",
+   "14:6 15:2 10:8",
+   "12:12 r:4"
+  ],
+  "A2": [
+   "19:4 17:4 15:4 12:4",
+   "20:8 19:4 15:4",
+   "22:6 19:2 15:8",
+   "17:16"
+  ],
+  "B": [
+   "17:8 20:4 24:4",
+   "22:12 20:4",
+   "19:6 15:2 14:4 12:4",
+   "15:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "punch",
+   "swing": 0.06,
+   "k": "x.....x.x..x....",
+   "s": "....x.......x...",
+   "h": "x.x.x.x.x.x.x.x.",
+   "oh": "",
+   "p": "......x.......x.",
+   "sh": "",
+   "groove": "robot",
+   "c": "....x.......x...",
+   "t": "",
+   "pump": 0.35
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 - . 1' . 8 - . 5 . 7 . 8 . a .",
+   "line": "funk"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      2,
+      2,
+      0.8
+     ],
+     [
+      6,
+      2,
+      0.7
+     ],
+     [
+      10,
+      2,
+      0.8
+     ],
+     [
+      14,
+      2,
+      0.7
+     ]
+    ]
+   ],
+   "style": "off"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "robot"
+  },
+  "counter": {
+   "inst": "arp",
+   "rate": 16,
+   "pat": "updown"
+  },
+  "texture": {
+   "type": "machine",
+   "level": 0.4
+  },
+  "riff": {
+   "inst": "arp",
+   "pat": "8 8' . 8 . 7 . 5 8 8' . 8 . 10 . 7",
+   "hook": "stutter",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 36,
+ "duration_sec": 80.0,
+ "instrumentation": {
+  "drums": "punch",
+  "bass": "moog",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "robot",
+  "counter": "arp",
+  "texture": "machine",
+  "riff": "arp"
+ }
+}

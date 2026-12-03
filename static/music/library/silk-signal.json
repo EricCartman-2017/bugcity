@@ -1,0 +1,237 @@
+{
+ "id": "silk-signal",
+ "title": "Silk Signal",
+ "collection": "velvet",
+ "version": 1,
+ "original": true,
+ "weather": null,
+ "place": "any",
+ "bpm": 100,
+ "key": {
+  "tonic": "G",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.5,
+ "mood": [
+  "smooth",
+  "grooving",
+  "cool"
+ ],
+ "character": "The groovier one: a gliding bass, Rhodes chops, a muted guitar lick and a sax hook.",
+ "progressions": {
+  "A": [
+   "im9",
+   "bVII9sus",
+   "bVImaj7",
+   "ivm9"
+  ],
+  "B": [
+   "bIIImaj9",
+   "ivm9",
+   "bVImaj9",
+   "V7"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "19:2 r:2 19:2 22:2 r:2 19:2 17:4",
+   "15:4 17:4 20:4 r:4",
+   "19:6 15:2 12:8",
+   "17:8 r:4 15:4"
+  ],
+  "A2": [
+   "24:2 r:2 22:2 19:2 r:2 22:2 24:4",
+   "22:4 20:4 17:8",
+   "26:6 24:2 19:8",
+   "22:16"
+  ],
+  "B": [
+   "19:8 22:4 26:4",
+   "24:12 22:4",
+   "27:6 24:2 22:4 19:4",
+   "23:8 26:8"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.12,
+   "k": "x.....x...x.....",
+   "s": "",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "",
+   "p": "....x.......x...",
+   "sh": "o.o.o.o.o.o.o.o.",
+   "groove": "sadegroove",
+   "c": "",
+   "t": "",
+   "pump": 0.1
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 - - 8' . 1 - 5 . . 7 - 5 . a -",
+   "line": "sau"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      3,
+      1
+     ],
+     [
+      3,
+      2,
+      0.6
+     ],
+     [
+      8,
+      2,
+      0.9
+     ],
+     [
+      11,
+      3,
+      0.7
+     ]
+    ],
+    [
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      6,
+      2,
+      0.7
+     ],
+     [
+      8,
+      3,
+      0.9
+     ],
+     [
+      14,
+      2,
+      0.6
+     ]
+    ]
+   ],
+   "style": "chops"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "sax"
+  },
+  "texture": {
+   "type": "vinyl",
+   "level": 0.2
+  },
+  "riff": {
+   "inst": "guitar",
+   "pat": ". . 10 . 8 . 5 - . . 8 7 5 . 3 -",
+   "hook": "lick",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796086483,
+ "bars_total": 36,
+ "duration_sec": 86.4,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "moog",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "sax",
+  "texture": "vinyl",
+  "riff": "guitar"
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "warm-signal",
+ "title": "Warm Signal",
+ "collection": "something-about-us",
+ "version": 1,
+ "original": true,
+ "weather": null,
+ "place": "inside",
+ "bpm": 100,
+ "key": {
+  "tonic": "Eb",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.5,
+ "mood": [
+  "warm",
+  "intimate",
+  "nostalgic"
+ ],
+ "character": "The emotional foundation: Rhodes, a sliding bass and a wordless robot voice that feels almost human.",
+ "progressions": {
+  "A": [
+   "Imaj9",
+   "iiim9",
+   "vim9",
+   "IVmaj9",
+   "iim9",
+   "iiim7",
+   "IVmaj9",
+   "V9sus"
+  ],
+  "B": [
+   "IVmaj9",
+   "V9sus",
+   "iiim9",
+   "vim9",
+   "iim9",
+   "iiim7",
+   "IVmaj9",
+   "V9sus"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "7:6 11:2 12:8",
+   "14:6 11:2 7:8",
+   "4:4 7:4 11:4 12:4",
+   "9:12 r:4",
+   "5:6 9:2 12:8",
+   "11:6 7:2 14:8",
+   "12:4 16:4 14:4 12:4",
+   "14:12 r:4"
+  ],
+  "B": [
+   "9:8 12:4 16:4",
+   "14:12 12:4",
+   "11:8 14:4 19:4",
+   "16:12 r:4",
+   "17:6 16:2 14:4 12:4",
+   "11:8 7:8",
+   "9:4 12:4 16:4 19:4",
+   "17:8 16:4 14:4"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 8,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.5
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B"
+   ],
+   "lv": {
+    "pad": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A"
+   ],
+   "lv": {}
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.14,
+   "k": "x.........x..o..",
+   "s": "....x.......x...",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "..............x.",
+   "p": "",
+   "sh": "",
+   "groove": "soul"
+  },
+  "bass": {
+   "inst": "round",
+   "pat": [
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     1,
+     12
+    ],
+    [
+     6,
+     2,
+     0
+    ],
+    [
+     8,
+     3,
+     7
+    ],
+    [
+     11,
+     2,
+     0
+    ],
+    [
+     14,
+     2,
+     10
+    ]
+   ],
+   "line": "soul"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "robot"
+  },
+  "texture": {
+   "type": "vinyl",
+   "level": 0.35
+  }
+ },
+ "parents": [],
+ "created": 1796083824,
+ "bars_total": 32,
+ "duration_sec": 76.8,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "robot",
+  "texture": "vinyl"
+ }
+}

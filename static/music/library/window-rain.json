@@ -1,0 +1,229 @@
+{
+ "id": "window-rain",
+ "title": "Window Rain",
+ "collection": "weather",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "rain"
+ ],
+ "place": "outside",
+ "bpm": 90,
+ "key": {
+  "tonic": "D",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.35,
+ "mood": [
+  "intimate",
+  "reflective",
+  "tender"
+ ],
+ "character": "Brushes and Rhodes behind a rainy window; the robot voice hums to itself.",
+ "progressions": {
+  "A": [
+   "im9",
+   "bVImaj9",
+   "ivm9",
+   "bVII9sus"
+  ],
+  "B": [
+   "bIIImaj9",
+   "bVImaj9",
+   "ivm9",
+   "vm7"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "15:8 14:4 10:4",
+   "12:12 r:4",
+   "8:6 10:2 12:8",
+   "15:12 r:4"
+  ],
+  "A2": [
+   "19:6 17:2 15:8",
+   "17:8 15:4 12:4",
+   "14:6 12:2 10:8",
+   "12:16"
+  ],
+  "B": [
+   "19:8 15:4 12:4",
+   "17:12 15:4",
+   "14:6 15:2 17:4 19:4",
+   "19:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.6
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0,
+    "lead": 0,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 0.9
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "brush",
+   "swing": 0.18,
+   "k": "x.........x.....",
+   "s": "....o.......o...",
+   "h": "",
+   "oh": "",
+   "p": "",
+   "sh": "x.o.x.o.x.o.x.o.",
+   "groove": "brush",
+   "c": "",
+   "t": "",
+   "pump": 0
+  },
+  "bass": {
+   "inst": "round",
+   "notes": "1 - - - - - - - 5 - - - a - - -",
+   "line": "slow"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "robot"
+  },
+  "texture": {
+   "type": "rain",
+   "level": 0.6
+  },
+  "riff": {
+   "inst": "piano",
+   "pat": "8 . . . 5 . . . 10 . . . 7 . . .",
+   "hook": "drip",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 36,
+ "duration_sec": 96.0,
+ "instrumentation": {
+  "drums": "brush",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "robot",
+  "texture": "rain",
+  "riff": "piano"
+ }
+}

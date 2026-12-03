@@ -1,0 +1,212 @@
+{
+ "id": "quiet-equation",
+ "title": "Quiet Equation",
+ "collection": "something-about-us",
+ "version": 1,
+ "original": true,
+ "weather": [
+  "night"
+ ],
+ "place": "any",
+ "bpm": 100,
+ "key": {
+  "tonic": "E",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.45,
+ "mood": [
+  "melancholic",
+  "hypnotic",
+  "beautiful"
+ ],
+ "character": "A looping baroque-style synth arpeggio over a slowly descending progression; analog strings, a singing bass and a gliding synth solo.",
+ "progressions": {
+  "A": [
+   "im",
+   "bVII",
+   "bVI",
+   "V7"
+  ],
+  "B": [
+   "ivm",
+   "bVII",
+   "bIIImaj7",
+   "bVImaj7"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "12:6 15:2 19:8",
+   "17:8 14:4 10:4",
+   "15:6 12:2 8:8",
+   "11:12 r:4"
+  ],
+  "A2": [
+   "19:4 17:4 15:4 12:4",
+   "14:6 17:2 22:8",
+   "20:8 19:4 15:4",
+   "19:4 17:4 14:4 11:4"
+  ],
+  "B": [
+   "17:8 20:4 24:4",
+   "22:12 17:4",
+   "19:6 15:2 14:8",
+   "12:16"
+  ],
+  "B2": [
+   "24:6 22:2 20:8",
+   "17:8 14:4 10:4",
+   "15:4 19:4 22:8",
+   "19:8 15:4 12:4"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 8,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.5,
+    "chords": 0,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "strings",
+   "prog": "A",
+   "bars": 8,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 1,
+    "lead": 0,
+    "counter": 0,
+    "pad": 1,
+    "chords": 0.5,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "pad": 1,
+    "riff": 0.8
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B2"
+   ],
+   "lv": {
+    "pad": 1,
+    "riff": 0.5
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "pad": 1,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 8,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.7,
+    "pad": 1,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.06,
+   "k": "x.......x.......",
+   "s": "",
+   "h": "..o...o...o...o.",
+   "oh": "",
+   "p": "",
+   "sh": "",
+   "groove": "soul",
+   "c": "....o.......o...",
+   "t": "",
+   "pump": 0.25
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 - - - 5 - 8 - 7 - - - 5 - a -",
+   "line": "veridis"
+  },
+  "chords": {
+   "inst": "piano",
+   "comp": [
+    [
+     [
+      0,
+      16,
+      0.9
+     ]
+    ]
+   ],
+   "style": "whole"
+  },
+  "pad": {
+   "inst": "synthstr"
+  },
+  "lead": {
+   "inst": "solo"
+  },
+  "texture": {
+   "type": "vinyl",
+   "level": 0.25
+  },
+  "riff": {
+   "inst": "harpsi",
+   "pat": "1 3 5 3 8 5 3 5 1 3 5 3 8 5 3 5",
+   "hook": "baroque",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 48,
+ "duration_sec": 115.2,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "moog",
+  "chords": "piano",
+  "pad": "synthstr",
+  "lead": "solo",
+  "texture": "vinyl",
+  "riff": "harpsi"
+ }
+}

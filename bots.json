@@ -1,0 +1,398 @@
+{
+  "_help": "One entry per bot. cmd = what to run (blank = a normal terminal you type in). cwd = folder it runs in. autostart = start when the deck opens. status_file = a JSON file (relative to cwd) to show on the bot's card. actions = extra buttons that run a one-off command in cwd. After editing, click 'Reload config' in the deck.",
+  "weather": {
+    "auto_location": true,
+    "lat": null,
+    "lon": null,
+    "name": null
+  },
+  "bots": [
+    {
+      "name": "example",
+      "label": "Example Bot",
+      "color": "#d96a8a",
+      "sprite": "robot",
+      "cwd": "@app",
+      "cmd": "while true; do echo \"tick $(date +%H:%M:%S) - replace this with your own bot's command in bots.json\"; sleep 30; done",
+      "autostart": true,
+      "note": "A demo bot. Edit its cmd in bots.json to run your own script.",
+      "group": "Watchtower",
+      "autopilot": "advise"
+    },
+    {
+      "name": "coach",
+      "label": "Coach",
+      "look": {
+        "name": "Tally Whistle",
+        "species": "dragonfly",
+        "title": "Coach",
+        "shell": "#3f8f8a",
+        "cloak": "#22304a",
+        "trim": "#ffd166",
+        "mask": "half",
+        "maskc": "#e8e0cc",
+        "head": "feather",
+        "acc": "satchel",
+        "glow": "#7cf0a0",
+        "tool": "chalk",
+        "body": "std",
+        "personality": "Calm, fair and a stickler for your own rules; never tells you what to buy.",
+        "quirk": "Taps a tiny chalkboard; the whistle stays silent unless a rule is broken."
+      },
+      "color": "#3f8f8a",
+      "sprite": "oracle",
+      "cwd": "@app",
+      "cmd": "echo 'Coach on duty: paper ideas from your own rules (coach/rules.md). No orders, not investment advice. Open the COACH button.'; while true; do sleep 3600; done",
+      "autostart": true,
+      "notify": false,
+      "watch_errors": false,
+      "note": "Paper ideas checked against your own rules. Open the COACH button at the top.",
+      "machine": "monitor",
+      "group": "Finance Center",
+      "floor": "Coach Room"
+    },
+    {
+      "name": "claude-trading",
+      "label": "Claude · Trading",
+      "look": {
+        "name": "Oracle Moss",
+        "species": "mantis",
+        "title": "Seer",
+        "shell": "#4b7a5c",
+        "cloak": "#1b2840",
+        "trim": "#7fe0c8",
+        "mask": "hood",
+        "maskc": "#10192b",
+        "head": "hood",
+        "acc": "crystal",
+        "glow": "#7fe0ff",
+        "tool": "crystal",
+        "body": "std",
+        "personality": "Speaks rarely and reads charts like weather.",
+        "quirk": "Stares into charts; the crystal glows while thinking."
+      },
+      "color": "#e0c34a",
+      "sprite": "oracle",
+      "room": "vault",
+      "group": "Claude Lab",
+      "cwd": "~/Documents",
+      "cmd": "@claude",
+      "autostart": true,
+      "notify": false,
+      "watch_errors": false,
+      "note": "An AI terminal for market research (read-only; it never places orders)."
+    },
+    {
+      "name": "claude-school",
+      "label": "Claude · School",
+      "look": {
+        "name": "Quill",
+        "species": "bookworm",
+        "title": "Scholar",
+        "shell": "#d8c398",
+        "cloak": "#2a3a63",
+        "trim": "#e0a458",
+        "mask": "round",
+        "maskc": "#d8c398",
+        "head": "none",
+        "acc": "specs",
+        "glow": "#ffe0a0",
+        "tool": "chalk",
+        "body": "std",
+        "personality": "Endlessly curious; apologizes to books when closing them.",
+        "quirk": "Flips pages and raises a tiny chalk."
+      },
+      "color": "#7fb0d6",
+      "sprite": "oracle",
+      "room": "study",
+      "group": "Claude Lab",
+      "cwd": "~/Documents",
+      "cmd": "@claude",
+      "autostart": true,
+      "notify": false,
+      "watch_errors": false,
+      "note": "Claude for school."
+    },
+    {
+      "name": "claude-research",
+      "label": "Claude · Research",
+      "look": {
+        "name": "Lantern",
+        "species": "lantern moth",
+        "title": "Explorer",
+        "shell": "#93a5d0",
+        "cloak": "#27304f",
+        "trim": "#e8d7a8",
+        "mask": "half",
+        "maskc": "#e8e0cc",
+        "head": "feather",
+        "acc": "lantern",
+        "glow": "#ffb35a",
+        "tool": "lantern",
+        "body": "std",
+        "personality": "Brave in the dark, never goes anywhere without a light.",
+        "quirk": "Holds a lantern that brightens when it finds something."
+      },
+      "color": "#e07b3a",
+      "sprite": "oracle",
+      "room": "library",
+      "group": "Claude Lab",
+      "cwd": "~/Documents",
+      "cmd": "@claude",
+      "autostart": true,
+      "notify": false,
+      "watch_errors": false,
+      "note": "Claude for research."
+    },
+    {
+      "name": "shell",
+      "label": "Main Shell",
+      "look": {
+        "name": "Burrow",
+        "species": "mole cricket",
+        "title": "Digger",
+        "shell": "#8a6a50",
+        "cloak": "#2d3550",
+        "trim": "#d8a24a",
+        "mask": "visor",
+        "maskc": "#3a3f58",
+        "head": "helmet",
+        "acc": "lamp",
+        "glow": "#ffe27a",
+        "tool": "pick",
+        "body": "std",
+        "personality": "Gruff and practical, happiest elbow-deep in a tunnel.",
+        "quirk": "Digs whenever commands run."
+      },
+      "color": "#9a8cd0",
+      "sprite": "wizard",
+      "cwd": "~",
+      "cmd": "",
+      "autostart": true,
+      "group": "Workshop",
+      "autopilot": "advise"
+    },
+    {
+      "name": "builder",
+      "label": "Builder",
+      "look": {
+        "name": "Forgemother",
+        "species": "rhinoceros beetle",
+        "title": "Smith",
+        "shell": "#4d5470",
+        "cloak": "#262c44",
+        "trim": "#ff8a3c",
+        "mask": "full",
+        "maskc": "#3b4260",
+        "head": "horn",
+        "acc": "hammer",
+        "glow": "#ff8a3c",
+        "tool": "hammer",
+        "body": "big",
+        "personality": "Stern and warm at once; every build gets her full weight.",
+        "quirk": "Sparks fly on every edit; she leads the construction ants."
+      },
+      "kind": "builder",
+      "color": "#ff7a1a",
+      "group": "Workshop",
+      "cwd": "@app",
+      "cmd": "",
+      "machine": "forge"
+    }
+  ],
+  "looks": {
+    "_help": "Character sheets for bugs that are not stations (the Foreman). Station bugs use the look block on their own entry; Hub bugs keep theirs on the agent card.",
+    "foreman": {
+      "name": "Warden",
+      "species": "stick insect",
+      "title": "Foreman",
+      "shell": "#7f9c6e",
+      "cloak": "#1a2644",
+      "trim": "#d8c070",
+      "mask": "half",
+      "maskc": "#cfd6b0",
+      "head": "stick",
+      "acc": "staff",
+      "glow": "#ffd166",
+      "tool": "bell",
+      "body": "tall",
+      "personality": "Tall, calm and watchful; rings the little bell when the work is done.",
+      "quirk": "Leans on a staff with a tiny bell."
+    },
+    "leader": {
+      "name": "Warlord",
+      "species": "stag beetle",
+      "title": "Warlord",
+      "shell": "#8a4a2a",
+      "cloak": "#6e1f2c",
+      "trim": "#ffd166",
+      "mask": "half",
+      "maskc": "#2a1a14",
+      "head": "mandibles",
+      "acc": "scarf",
+      "glow": "#ffd166",
+      "tool": "megaphone",
+      "body": "big",
+      "personality": "Commanding and loud; posts the paper bot's calls from the podium.",
+      "quirk": "Booms into a tiny megaphone."
+    },
+    "dj": {
+      "name": "Vinyl",
+      "species": "cricket",
+      "title": "DJ",
+      "shell": "#ff5fb8",
+      "cloak": "#2a2a50",
+      "trim": "#ffd1ec",
+      "mask": "visor",
+      "maskc": "#3a3f58",
+      "head": "antennae",
+      "acc": "none",
+      "glow": "#ff5fb8",
+      "tool": "wire",
+      "body": "std",
+      "personality": "Never stops humming.",
+      "quirk": "Nods to a beat only it can hear."
+    }
+  },
+  "hive": {
+    "_help": "THE HIVE apartment tower. units: one per bug {bot = machine name (or 'foreman'), floor 1 = bottom, slot 0-2, style}; interns = the shared loft. New machines get the next free unit automatically.",
+    "floors": 5,
+    "laundry": {
+      "floor": 1,
+      "slot": 2
+    },
+    "sleep": {
+      "_help": "Bedtime and wake-up (local 24h time) per bug, keyed by machine name (foreman, interns too). Edit freely.",
+      "foreman": [
+        "21:30",
+        "05:30"
+      ],
+      "claude-school": [
+        "23:30",
+        "07:00"
+      ],
+      "shell": [
+        "00:00",
+        "08:00"
+      ],
+      "claude-research": [
+        "01:00",
+        "09:00"
+      ],
+      "claude-trading": [
+        "03:00",
+        "11:00"
+      ],
+      "builder": [
+        "23:00",
+        "06:30"
+      ],
+      "interns": [
+        "00:30",
+        "08:30"
+      ]
+    },
+    "units": [
+      {
+        "bot": "claude-trading",
+        "floor": 2,
+        "slot": 0,
+        "style": "oracle"
+      },
+      {
+        "bot": "claude-school",
+        "floor": 2,
+        "slot": 1,
+        "style": "quill"
+      },
+      {
+        "bot": "claude-research",
+        "floor": 2,
+        "slot": 2,
+        "style": "lantern"
+      },
+      {
+        "bot": "shell",
+        "floor": 3,
+        "slot": 2,
+        "style": "burrow"
+      },
+      {
+        "bot": "builder",
+        "floor": 4,
+        "slot": 0,
+        "style": "forge"
+      },
+      {
+        "bot": "foreman",
+        "floor": 4,
+        "slot": 1,
+        "style": "warden"
+      }
+    ]
+  },
+  "buildings": {
+    "_help": "Optional floor order per building, floor 1 first (= bottom). A bot picks its floor with \"floor\": \"<name>\".",
+    "Finance Center": {
+      "floors": [
+        "Trading Desk",
+        "Network Room",
+        "Coach Room",
+        "Arena",
+        "War Room"
+      ]
+    },
+    "Watchtower": {
+      "floors": [
+        "Watch Floor",
+        "Newsroom",
+        "Wire Room"
+      ]
+    }
+  },
+  "models": {
+    "autopilot": "claude:haiku",
+    "foreman": "claude:sonnet",
+    "builder": "claude:sonnet",
+    "_help": "provider:model per job. Providers: claude (haiku/sonnet/opus), gemini (e.g. gemini:gemini-2.5-flash, gemini:gemini-flash), codex = ChatGPT via the Codex CLI (e.g. codex:gpt-5, or just codex for its default). The Builder always stays on Claude. Gemini/ChatGPT run read-only (autopilot = advise only)."
+  },
+  "hub": {
+    "max_claude_calls_per_day": 20,
+    "max_total_calls_per_day": 300
+  },
+  "hub_posts": {
+    "_help": "Default posts per Hub agent (read-only helpers). bot = station name from this file, 'ledger' = Ledger, '*' = any station that goes to ALERT. mode = demand | every (hours) | alert | close (weekdays after market close) | daily (at HH:MM). Edits made on an agent card are saved in hub/agents/<name>.md and win over these.",
+    "Researcher": [
+      {
+        "bot": "example",
+        "mode": "every",
+        "hours": 6
+      }
+    ],
+    "Checker": [
+      {
+        "bot": "example",
+        "mode": "every",
+        "hours": 3
+      },
+      {
+        "bot": "*",
+        "mode": "alert"
+      }
+    ],
+    "Writer": [
+      {
+        "bot": "ledger",
+        "mode": "daily",
+        "at": "21:00"
+      }
+    ]
+  },
+  "autopilot": {
+    "default": "advise",
+    "cooldown_sec": 600,
+    "max_turns": 30,
+    "timeout_sec": 900,
+    "_help": "Per bot: autopilot = off | advise (Claude diagnoses, read-only) | fix (Claude may edit files in cwd, run commands, and restart the bot). autopilot_check_min = routine review every N minutes (0 = only on errors/crashes)."
+  }
+}

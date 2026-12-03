@@ -1,0 +1,194 @@
+{
+ "id": "polaroid-static",
+ "title": "Polaroid Static",
+ "collection": "digital-memories",
+ "version": 1,
+ "original": true,
+ "weather": null,
+ "place": "inside",
+ "bpm": 96,
+ "key": {
+  "tonic": "D",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.4,
+ "mood": [
+  "dreamy",
+  "fragmented",
+  "nostalgic"
+ ],
+ "character": "Music-box fragments drifting over faded pads; memories that skip like an old disc.",
+ "progressions": {
+  "A": [
+   "Imaj9",
+   "IVmaj9",
+   "vim9",
+   "iiim7"
+  ],
+  "B": [
+   "iim9",
+   "V9sus",
+   "IVmaj9",
+   "Imaj9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "12:2 r:2 16:2 r:2 19:4 r:4",
+   "21:2 r:2 19:2 r:2 17:6 r:2",
+   "16:4 r:2 14:2 11:8",
+   "r:4 11:4 14:8"
+  ],
+  "A2": [
+   "19:2 r:2 16:2 r:2 12:4 r:4",
+   "17:2 r:2 21:2 r:2 24:6 r:2",
+   "23:4 r:2 21:2 16:8",
+   "r:4 19:4 16:8"
+  ],
+  "B": [
+   "14:6 17:2 21:8",
+   "19:12 r:4",
+   "23:6 21:2 19:4 16:4",
+   "12:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 4,
+   "mel": [
+    "B"
+   ],
+   "lv": {
+    "pad": 1
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.4
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.12,
+   "k": "x.........x.....",
+   "s": "",
+   "h": "o.o.o.o.o.o.o.o.",
+   "oh": "",
+   "p": "....o.......o...",
+   "sh": "",
+   "groove": "cloud"
+  },
+  "bass": {
+   "inst": "round",
+   "pat": [
+    [
+     0,
+     6,
+     0
+    ],
+    [
+     8,
+     4,
+     7
+    ],
+    [
+     13,
+     3,
+     0
+    ]
+   ],
+   "line": "slow"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      12,
+      0.8
+     ]
+    ],
+    [
+     [
+      4,
+      12,
+      0.7
+     ]
+    ]
+   ],
+   "style": "float"
+  },
+  "pad": {
+   "inst": "air"
+  },
+  "lead": {
+   "inst": "glass"
+  },
+  "counter": {
+   "inst": "glass",
+   "rate": 8,
+   "pat": "updown"
+  },
+  "texture": {
+   "type": "static",
+   "level": 0.4
+  }
+ },
+ "parents": [],
+ "created": 1796083824,
+ "bars_total": 24,
+ "duration_sec": 60.0,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "air",
+  "lead": "glass",
+  "counter": "glass",
+  "texture": "static"
+ }
+}

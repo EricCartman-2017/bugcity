@@ -1,0 +1,185 @@
+{
+ "id": "final-broadcast",
+ "title": "Final Broadcast",
+ "collection": "last-transmission",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "night"
+ ],
+ "place": "any",
+ "bpm": 84,
+ "key": {
+  "tonic": "A",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.2,
+ "mood": [
+  "melancholic",
+  "distant",
+  "closing"
+ ],
+ "character": "The last signal before the station goes quiet; a far-away robot voice through radio static.",
+ "progressions": {
+  "A": [
+   "im9",
+   "bVImaj9",
+   "bIIImaj9",
+   "vm7"
+  ],
+  "B": [
+   "ivm9",
+   "im9",
+   "bVImaj9",
+   "bVII9sus"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "19:8 15:4 14:4",
+   "12:12 r:4",
+   "14:6 15:2 19:8",
+   "17:16"
+  ],
+  "A2": [
+   "24:8 22:4 19:4",
+   "20:6 19:2 15:8",
+   "22:8 19:4 17:4",
+   "19:16"
+  ],
+  "B": [
+   "17:8 20:4 24:4",
+   "22:12 19:4",
+   "24:6 22:2 20:4 19:4",
+   "17:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.55
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 4,
+   "mel": [
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A"
+   ],
+   "lv": {
+    "riff": 0.8
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.4,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.1,
+   "k": "x...............",
+   "s": "",
+   "h": "",
+   "oh": "",
+   "p": "............o...",
+   "sh": "o.o.o.o.o.o.o.o.",
+   "groove": "sparse",
+   "c": "",
+   "t": "",
+   "pump": 0
+  },
+  "bass": {
+   "inst": "round",
+   "notes": "1 - - - - - - - - - - - - - a -",
+   "line": "hold"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      16,
+      0.9
+     ]
+    ]
+   ],
+   "style": "whole"
+  },
+  "pad": {
+   "inst": "synthstr"
+  },
+  "lead": {
+   "inst": "robot"
+  },
+  "texture": {
+   "type": "radio",
+   "level": 0.5
+  },
+  "riff": {
+   "inst": "harpsi",
+   "pat": "8 5 3 5 1 5 3 5 8 5 3 5 10 8 5 3",
+   "hook": "baroque2",
+   "oct": 0
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "late_night": true,
+ "bars_total": 24,
+ "duration_sec": 68.6,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "synthstr",
+  "lead": "robot",
+  "texture": "radio",
+  "riff": "harpsi"
+ }
+}

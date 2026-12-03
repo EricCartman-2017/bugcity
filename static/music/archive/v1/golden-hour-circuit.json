@@ -1,0 +1,240 @@
+{
+ "id": "golden-hour-circuit",
+ "title": "Golden Hour Circuit",
+ "collection": "weather",
+ "version": 1,
+ "original": true,
+ "weather": [
+  "golden"
+ ],
+ "place": "outside",
+ "bpm": 96,
+ "key": {
+  "tonic": "Ab",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.5,
+ "mood": [
+  "warm",
+  "emotional",
+  "cinematic"
+ ],
+ "character": "Sunrise and sunset: strings swell slowly and the melody opens up as the light changes.",
+ "progressions": {
+  "A": [
+   "Imaj9",
+   "IVmaj9",
+   "iiim7",
+   "vim9"
+  ],
+  "B": [
+   "iim9",
+   "V9sus",
+   "IVmaj9",
+   "Imaj9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "16:6 19:2 23:8",
+   "21:8 19:4 17:4",
+   "19:6 16:2 14:8",
+   "21:12 r:4"
+  ],
+  "A2": [
+   "24:4 23:4 19:4 16:4",
+   "24:8 21:4 19:4",
+   "26:6 23:2 19:8",
+   "28:16"
+  ],
+  "B": [
+   "17:8 21:4 26:4",
+   "24:12 21:4",
+   "28:6 26:2 24:4 21:4",
+   "24:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.7
+   },
+   "fade": 1
+  },
+  {
+   "sec": "rise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "drums": 0.5,
+    "counter": 0
+   }
+  },
+  {
+   "sec": "open",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1
+   }
+  },
+  {
+   "sec": "peak",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.5
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.1,
+   "k": "x.....x...x.....",
+   "s": "....x.......x...",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "..............o.",
+   "p": "",
+   "sh": "",
+   "groove": "golden"
+  },
+  "bass": {
+   "inst": "round",
+   "pat": [
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     1,
+     12
+    ],
+    [
+     6,
+     2,
+     0
+    ],
+    [
+     8,
+     3,
+     7
+    ],
+    [
+     11,
+     2,
+     0
+    ],
+    [
+     14,
+     2,
+     10
+    ]
+   ],
+   "line": "soul"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "robot"
+  },
+  "counter": {
+   "inst": "glass",
+   "rate": 8,
+   "pat": "up"
+  },
+  "texture": {
+   "type": "air",
+   "level": 0.4
+  }
+ },
+ "parents": [],
+ "created": 1796083824,
+ "bars_total": 32,
+ "duration_sec": 80.0,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "robot",
+  "counter": "glass",
+  "texture": "air"
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "kite-wire",
+ "title": "Kite Wire",
+ "collection": "weather",
+ "version": 1,
+ "original": true,
+ "weather": [
+  "windy"
+ ],
+ "place": "outside",
+ "bpm": 100,
+ "key": {
+  "tonic": "A",
+  "mode": "dorian"
+ },
+ "timeSig": "4/4",
+ "energy": 0.55,
+ "mood": [
+  "airy",
+  "flowing",
+  "restless"
+ ],
+ "character": "Arpeggios that tumble like kites, shuffling hats and gusts of filtered air.",
+ "progressions": {
+  "A": [
+   "im9",
+   "IV9",
+   "bIIImaj9",
+   "bVIImaj9"
+  ],
+  "B": [
+   "bVIImaj9",
+   "IV9",
+   "iim7",
+   "im9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "19:6 15:2 14:8",
+   "21:8 19:4 17:4",
+   "22:6 19:2 15:8",
+   "21:16"
+  ],
+  "A2": [
+   "24:4 22:4 19:4 15:4",
+   "26:8 24:4 21:4",
+   "26:6 24:2 19:8",
+   "21:16"
+  ],
+  "B": [
+   "14:8 17:4 21:4",
+   "24:12 r:4",
+   "26:6 24:2 21:4 17:4",
+   "19:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A2"
+   ],
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.16,
+   "k": "x......x..x.....",
+   "s": "....x.......x...",
+   "h": "xoxoxoxoxoxoxoxo",
+   "oh": "",
+   "p": "",
+   "sh": "o.o.o.o.o.o.o.o.",
+   "groove": "windy"
+  },
+  "bass": {
+   "inst": "round",
+   "pat": [
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     3,
+     1,
+     12
+    ],
+    [
+     6,
+     2,
+     0
+    ],
+    [
+     8,
+     3,
+     7
+    ],
+    [
+     11,
+     2,
+     0
+    ],
+    [
+     14,
+     2,
+     10
+    ]
+   ],
+   "line": "soul"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      2,
+      2,
+      0.8
+     ],
+     [
+      6,
+      2,
+      0.7
+     ],
+     [
+      10,
+      2,
+      0.8
+     ],
+     [
+      14,
+      2,
+      0.7
+     ]
+    ]
+   ],
+   "style": "off"
+  },
+  "pad": {
+   "inst": "air"
+  },
+  "lead": {
+   "inst": "synth"
+  },
+  "counter": {
+   "inst": "pluck",
+   "rate": 16,
+   "pat": "updown"
+  },
+  "texture": {
+   "type": "wind",
+   "level": 0.6
+  }
+ },
+ "parents": [],
+ "created": 1796083824,
+ "bars_total": 36,
+ "duration_sec": 86.4,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "air",
+  "lead": "synth",
+  "counter": "pluck",
+  "texture": "wind"
+ }
+}

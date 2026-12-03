@@ -1,0 +1,191 @@
+{
+ "id": "grey-satellite",
+ "title": "Grey Satellite",
+ "collection": "weather",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "cloudy"
+ ],
+ "place": "outside",
+ "bpm": 92,
+ "key": {
+  "tonic": "E",
+  "mode": "dorian"
+ },
+ "timeSig": "4/4",
+ "energy": 0.4,
+ "mood": [
+  "mellow",
+  "overcast",
+  "wistful"
+ ],
+ "character": "Clouds over the antennas: soft rims, a slow Rhodes and a pad that never quite resolves.",
+ "progressions": {
+  "A": [
+   "im9",
+   "IV9",
+   "im9",
+   "bVIImaj9"
+  ],
+  "B": [
+   "bIIImaj9",
+   "IV9",
+   "bVIImaj9",
+   "im9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "7:8 10:4 14:4",
+   "12:12 r:4",
+   "15:6 14:2 10:8",
+   "9:16"
+  ],
+  "A2": [
+   "19:8 17:4 15:4",
+   "21:6 19:2 15:8",
+   "14:8 12:4 10:4",
+   "9:16"
+  ],
+  "B": [
+   "14:8 19:4 17:4",
+   "21:12 19:4",
+   "17:6 14:2 12:4 10:4",
+   "7:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "riff": 0.55
+   }
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 4,
+   "mel": [
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "riff": 0.3
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A"
+   ],
+   "lv": {
+    "riff": 0.8
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.4,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.12,
+   "k": "x.........x.....",
+   "s": "",
+   "h": "o.o.o.o.o.o.o.o.",
+   "oh": "",
+   "p": "....o.......o...",
+   "sh": "",
+   "groove": "cloud",
+   "c": "",
+   "t": "",
+   "pump": 0
+  },
+  "bass": {
+   "inst": "round",
+   "notes": "1 - - - - - 5 - 8 - - - 7 - 5 -",
+   "line": "glide"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      12,
+      0.8
+     ]
+    ],
+    [
+     [
+      4,
+      12,
+      0.7
+     ]
+    ]
+   ],
+   "style": "float"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "synth"
+  },
+  "texture": {
+   "type": "air",
+   "level": 0.4
+  },
+  "riff": {
+   "inst": "glass",
+   "pat": ". . . . 12 - - - . . . . 10 - - -",
+   "hook": "sparse",
+   "oct": 0
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 24,
+ "duration_sec": 62.6,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "round",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "synth",
+  "texture": "air",
+  "riff": "glass"
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "id": "golden-hour-circuit",
+ "title": "Golden Hour Circuit",
+ "collection": "weather",
+ "version": 2,
+ "original": true,
+ "weather": [
+  "golden"
+ ],
+ "place": "outside",
+ "bpm": 96,
+ "key": {
+  "tonic": "Ab",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.5,
+ "mood": [
+  "warm",
+  "emotional",
+  "cinematic"
+ ],
+ "character": "Sunrise and sunset: strings swell slowly and the melody opens up as the light changes.",
+ "progressions": {
+  "A": [
+   "Imaj9",
+   "IVmaj9",
+   "iiim7",
+   "vim9"
+  ],
+  "B": [
+   "iim9",
+   "V9sus",
+   "IVmaj9",
+   "Imaj9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "16:6 19:2 23:8",
+   "21:8 19:4 17:4",
+   "19:6 16:2 14:8",
+   "21:12 r:4"
+  ],
+  "A2": [
+   "24:4 23:4 19:4 16:4",
+   "24:8 21:4 19:4",
+   "26:6 23:2 19:8",
+   "28:16"
+  ],
+  "B": [
+   "17:8 21:4 26:4",
+   "24:12 21:4",
+   "28:6 26:2 24:4 21:4",
+   "24:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.7,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "rise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "drums": 0.5,
+    "counter": 0,
+    "riff": 0.7
+   }
+  },
+  {
+   "sec": "open",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.5
+   }
+  },
+  {
+   "sec": "peak",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.5,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "soft",
+   "swing": 0.1,
+   "k": "x.....x...x.....",
+   "s": "....x.......x...",
+   "h": "x.o.x.o.x.o.x.o.",
+   "oh": "..............o.",
+   "p": "",
+   "sh": "",
+   "groove": "golden",
+   "c": "",
+   "t": "",
+   "pump": 0.2
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 - - - 5 - 8 - 7 - - - 5 - a -",
+   "line": "veridis"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      7,
+      1
+     ],
+     [
+      7,
+      3,
+      0.7
+     ],
+     [
+      10,
+      6,
+      0.8
+     ]
+    ],
+    [
+     [
+      0,
+      5,
+      1
+     ],
+     [
+      6,
+      2,
+      0.6
+     ],
+     [
+      8,
+      8,
+      0.85
+     ]
+    ]
+   ],
+   "style": "sync"
+  },
+  "pad": {
+   "inst": "synthstr"
+  },
+  "lead": {
+   "inst": "solo"
+  },
+  "counter": {
+   "inst": "glass",
+   "rate": 8,
+   "pat": "up"
+  },
+  "texture": {
+   "type": "air",
+   "level": 0.4
+  },
+  "riff": {
+   "inst": "harpsi",
+   "pat": "1 5 8 10 12 10 8 5 1 5 8 10 12 14 12 10",
+   "hook": "bloom",
+   "oct": 0
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 32,
+ "duration_sec": 80.0,
+ "instrumentation": {
+  "drums": "soft",
+  "bass": "moog",
+  "chords": "rhodes",
+  "pad": "synthstr",
+  "lead": "solo",
+  "counter": "glass",
+  "texture": "air",
+  "riff": "harpsi"
+ }
+}

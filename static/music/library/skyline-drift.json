@@ -1,0 +1,210 @@
+{
+ "id": "skyline-drift",
+ "title": "Skyline Drift",
+ "collection": "beyond-the-lights",
+ "version": 2,
+ "original": true,
+ "weather": null,
+ "place": "inside",
+ "bpm": 104,
+ "key": {
+  "tonic": "Bb",
+  "mode": "major"
+ },
+ "timeSig": "4/4",
+ "energy": 0.75,
+ "mood": [
+  "cinematic",
+  "expansive",
+  "hopeful"
+ ],
+ "character": "Wide strings, a soaring saw lead and pulsing arpeggios; the city seen from above at night.",
+ "progressions": {
+  "A": [
+   "vim9",
+   "IVmaj9",
+   "Imaj9",
+   "V9sus"
+  ],
+  "B": [
+   "IVmaj9",
+   "V9sus",
+   "iiim7",
+   "vim9"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "21:8 19:4 16:4",
+   "17:12 19:4",
+   "24:8 23:4 19:4",
+   "21:6 19:2 17:8"
+  ],
+  "A2": [
+   "21:4 24:4 26:8",
+   "28:8 26:4 24:4",
+   "26:6 24:2 21:8",
+   "19:16"
+  ],
+  "B": [
+   "19:8 21:4 26:4",
+   "24:12 r:4",
+   "23:6 21:2 19:4 16:4",
+   "21:16"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.7,
+    "riff": 1
+   },
+   "fade": 1
+  },
+  {
+   "sec": "rise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "drums": 0.5,
+    "counter": 0,
+    "riff": 0.7
+   }
+  },
+  {
+   "sec": "open",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1,
+    "riff": 0.5
+   }
+  },
+  {
+   "sec": "peak",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1,
+    "riff": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "lead": 0,
+    "bass": 0.5,
+    "riff": 1
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "punch",
+   "swing": 0.04,
+   "k": "x...x...x...x...",
+   "s": "....x.......x...",
+   "h": "o.o.o.o.o.o.o.o.",
+   "oh": "..x...x...x...x.",
+   "p": "",
+   "sh": "",
+   "groove": "four",
+   "c": "....x.......x...",
+   "t": "",
+   "pump": 0.45
+  },
+  "bass": {
+   "inst": "moog",
+   "notes": "1 . 8 . 1 . 8 . 1 . 8 . 1 . 8 a",
+   "line": "disco"
+  },
+  "chords": {
+   "inst": "rhodes",
+   "comp": [
+    [
+     [
+      0,
+      2,
+      0.8
+     ],
+     [
+      4,
+      2,
+      0.6
+     ],
+     [
+      8,
+      2,
+      0.8
+     ],
+     [
+      12,
+      2,
+      0.6
+     ]
+    ]
+   ],
+   "style": "pulse8"
+  },
+  "pad": {
+   "inst": "strings"
+  },
+  "lead": {
+   "inst": "solo"
+  },
+  "counter": {
+   "inst": "arp",
+   "rate": 16,
+   "pat": "up"
+  },
+  "texture": {
+   "type": "air",
+   "level": 0.4
+  },
+  "riff": {
+   "inst": "harpsi",
+   "pat": "8 5 8 3 8 5 8 3 8 5 8 3 8 5 8 7",
+   "hook": "pedal",
+   "oct": 12
+  }
+ },
+ "parents": [],
+ "created": 1796085578,
+ "bars_total": 32,
+ "duration_sec": 73.8,
+ "instrumentation": {
+  "drums": "punch",
+  "bass": "moog",
+  "chords": "rhodes",
+  "pad": "strings",
+  "lead": "solo",
+  "counter": "arp",
+  "texture": "air",
+  "riff": "harpsi"
+ }
+}

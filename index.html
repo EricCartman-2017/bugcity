@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BUGWORKS</title>
+<link rel="stylesheet" href="/static/xterm.css">
+<link rel="stylesheet" href="/static/css/app.css">
+<script src="/static/xterm.js"></script>
+<script src="/static/addon-fit.js"></script>
+</head>
+<body>
+<header>
+  <h1>BUGWORKS</h1>
+  <span id="counts" style="display:flex;gap:5px"></span>
+  <div id="cpill"></div>
+  <div class="sp"></div>
+  <span class="clock" id="clock"></span>
+  <button id="btnSound" title="Sound: music + effects / effects only / off">♪ MUSIC</button>
+  <button id="btnLogs" class="on" title="Show / hide the machine panel (terminal + logs). Hide it to make the city bigger.">▤ LOGS</button>
+  <button id="zoomOut" title="Zoom out">−</button><button id="zoomIn" title="Zoom in">+</button>
+  <button id="btnReload" title="Re-read bots.json">Reload</button>
+  <button id="btnEngine" title="Restart the engine to load updates">⟳ Engine</button>
+  <button id="btnQuit" class="danger" title="Stop every machine and shut down">Quit</button>
+  <div id="moreWrap">
+    <button id="btnMore" title="More tools" onclick="document.getElementById('moreWrap').classList.toggle('open')">▾ MORE</button>
+    <div id="moreMenu">
+      <button id="btnClaude" class="acc">+ Claude</button>
+      <button id="btnShell">+ Shell</button>
+      <button id="btnHooks" title="Make every Claude Code session on this Mac show up in the lab, even ones opened outside">Link Claudes</button>
+    </div>
+  </div>
+  <script>document.addEventListener('click',function(e){var w=document.getElementById('moreWrap');if(w&&w.classList.contains('open')&&(!w.contains(e.target)||(e.target.closest('#moreMenu')&&e.target.tagName==='BUTTON')))w.classList.remove('open')});</script>
+</header>
+
+<main>
+  <section id="map"><canvas id="mapc"></canvas></section>
+  <section id="side">
+    <div id="sidetabs"><button id="tabForeman" title="Chat with the Foreman">◈ FOREMAN</button><button id="tabBuilder" title="Open the Builder (the Forge)">⚒ BUILDER</button><span class="st" id="commsTab"></span></div>
+    <div id="info"><span class="t">SELECT A MACHINE</span></div>
+    <div id="helpers" title="Hub bugs that help this station (read-only)"></div>
+    <div id="controls"></div>
+    <div id="terms"><div id="empty">CLICK A MACHINE<br>TO OPEN ITS TERMINAL</div>
+      <div id="foremanview">
+        <h2>FOREMAN <span id="commsState" style="font-weight:500;color:var(--dim);letter-spacing:0"></span><span class="sp"></span><select id="fmProv" title="AI provider for the Foreman (the Builder always stays on Claude)"><option value="claude">CLAUDE</option><option value="gemini">GEMINI</option><option value="codex">CHATGPT</option></select><button id="chatClear" style="padding:1px 7px;font-size:10px">clear</button></h2>
+        <div id="chatwrap"><div id="chat"></div>
+          <div id="chatrow"><textarea id="chatin" placeholder="Tell the foreman what to do… e.g. tradingview qqq 5m"></textarea><button class="acc" id="chatSend">Send</button></div></div>
+      </div>
+      <div id="buildview">
+        <div id="bdhead"><b>THE BUILDER</b> · Tell it a feature you want. Claude edits this app, checks that it still works, and tells you when the update is ready (it never reloads by itself). Requests sent while it's busy wait in the queue. Every change is saved first, so you can undo it.</div>
+        <textarea id="breq" placeholder="e.g. add a machine that watches my Robinhood positions · show today's P&L on the Paper Bot furnace · make the alarm play a sound"></textarea>
+        <div id="bdrow"><button class="acc" id="bbuild">⚒ Build it</button><button class="danger" id="bbstop">Stop</button><span id="bdstat"></span></div>
+        <div id="bdq"></div>
+        <div id="bdhist"></div>
+        <div id="bdlog"></div>
+      </div>
+    </div>
+    <div id="bottom">
+      <div id="ovbox" hidden>
+        <div class="vh">◈ CLAUDE AUTOPILOT <span id="ovstate" style="font-weight:500;color:var(--dim)"></span></div>
+        <div class="v" id="ovverdict"></div>
+        <div id="askrow"><input id="ask" placeholder="Ask Claude about this machine…" autocomplete="off" spellcheck="false"><button class="acc" id="askBtn">Ask</button></div>
+      </div>
+      <div id="note"></div>
+      <details id="statusbox" hidden><summary>Status file</summary><pre id="statuspre"></pre></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="lbl">SEND ▶</span>
+  <div id="targets"></div>
+  <input id="cmd" placeholder="Type a command; Enter sends it to the highlighted machines (or the open one)" autocomplete="off" spellcheck="false">
+  <label><input type="checkbox" id="enter" checked> +Enter</label>
+  <button id="btnCtrlC" class="danger" title="Send Ctrl+C">Ctrl+C</button>
+</footer>
+<div id="mixer" class="pop"><div class="lh">♪ MIXER<span class="sp"></span><button id="mixClose" title="Close">×</button></div>
+  <div class="mb">
+    <label>MASTER<input type="range" id="mxMaster" min="0" max="100"></label>
+    <label>MUSIC<input type="range" id="mxMusic" min="0" max="100"></label>
+    <label>SFX<input type="range" id="mxSfx" min="0" max="100"></label>
+    <label class="chk"><input type="checkbox" id="mxMute"> MUTE ALL</label>
+    <label class="chk"><input type="checkbox" id="mxCrackle"> Vinyl crackle</label>
+    <div class="now"><canvas id="mxEq" width="31" height="12"></canvas><span id="mxNowT">—</span></div>
+    <button id="mxBooth">SKY DECK ›</button>
+  </div></div>
+<div id="booth" class="pop"><div class="lh">♪ DJ BOOTH<span class="sp"></span><button id="bthClose" title="Close">×</button></div>
+  <div class="mb">
+    <div class="np">NOW PLAYING</div><div id="bthName">—</div><div id="bthState" class="dim"></div>
+    <div class="brow"><button id="bthRemix">REMIX NOW</button><button id="bthPin">☆ KEEP THIS ONE</button><button id="bthUndo">UNDO</button></div>
+    <label>AUTO SWITCH<select id="bthAuto"><option value="off">off</option><option value="daily">daily at 6 AM</option><option value="6h">every 6h</option></select></label>
+    <div class="np">VERSIONS</div><div id="bthHist"></div>
+  </div></div>
+<button id="ledgerBtn"title="The ledger: what every machine said lately. Shines when there's news."><span class="pg"></span>LEDGER<span class="n" id="ledgerN"></span></button>
+<div id="ledger"><div class="lh">▤ LEDGER<span class="sp"></span><button id="ledgerClear" title="Empty the ledger">clear</button><button id="ledgerClose" title="Close">×</button></div><div id="ledgerList"></div></div>
+<div id="ubanner"><span class="t"></span><button class="acc" id="ubOpen">Open it</button><button id="ubLater">Later</button></div>
+<div id="reboot"><div class="stars"></div><div class="sky"></div><canvas id="rbGear" width="24" height="24"></canvas><div class="lights"><i></i><i></i><i></i></div>
+  <div id="rbTitle">CITY REBOOTING</div><div class="sub" id="rbSub">The engine is restarting. This window stays up and reconnects by itself.</div>
+  <pre id="rbLog"></pre><button class="acc" id="rbStart">Start engine</button></div>
+<div id="bp"><div class="bt">RECONSTRUCTING…</div></div>
+<script>try{ if (sessionStorage.getItem('bugworks.restore')){ var _b = document.getElementById('bp'); _b.style.display = 'block'; _b.style.opacity = '1'; if (matchMedia('(prefers-reduced-motion: reduce)').matches) _b.className = 'plain'; } }catch(e){}</script>
+<div id="toast"></div>
+<div id="modal"><div class="box" id="modalbox"></div></div>
+
+<!-- app code: classic scripts, loaded in this order (they share globals). See FILE MAP in CLAUDE.md -->
+<script src="/static/js/core.js"></script>
+<script src="/static/js/sound.js"></script>
+<script src="/static/js/music.js"></script>
+<script src="/static/js/bcm.js"></script>
+<script src="/static/js/guild.js"></script>
+<script src="/static/js/city.js"></script>
+<script src="/static/js/neonoir.js"></script>
+<script src="/static/js/cyber.js"></script>
+<script src="/static/js/cyber2.js"></script>
+<script src="/static/js/megascreens.js"></script>
+<script src="/static/js/mega.js"></script>
+<script src="/static/js/skydeck.js"></script>
+<script src="/static/js/weather.js"></script>
+<script src="/static/js/rooms.js"></script>
+<script src="/static/js/roomkit.js"></script>
+<script src="/static/js/roomdef.js"></script>
+<script src="/static/js/bugs.js"></script>
+<script src="/static/js/hub.js"></script>
+<script src="/static/js/hive.js"></script>
+<script src="/static/js/night.js"></script>
+<script src="/static/js/todo.js"></script>
+<script src="/static/js/leader.js"></script>
+<script src="/static/js/news.js"></script>
+<script src="/static/js/wire.js"></script>
+<script src="/static/js/wiremsg.js"></script>
+<script src="/static/js/arena.js"></script>
+<script src="/static/js/signals.js"></script>
+<script src="/static/js/panels.js"></script>
+<script src="/static/js/coach.js"></script>
+<script src="/static/js/qa.js"></script>
+<script src="/static/js/main.js"></script>
+</body>
+</html>

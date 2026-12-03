@@ -1,0 +1,243 @@
+{
+ "id": "iron-ring",
+ "title": "Iron Ring",
+ "collection": "underdog",
+ "version": 1,
+ "original": true,
+ "weather": null,
+ "place": "inside",
+ "bpm": 92,
+ "key": {
+  "tonic": "G",
+  "mode": "minor"
+ },
+ "timeSig": "4/4",
+ "energy": 0.8,
+ "mood": [
+  "gritty",
+  "determined",
+  "soulful"
+ ],
+ "character": "Dusty swung boom-bap, chopped organ stabs, an upright bass and a muted horn: training montage at 2 AM.",
+ "progressions": {
+  "A": [
+   "im9",
+   "bVImaj7",
+   "ivm9",
+   "V7"
+  ],
+  "B": [
+   "ivm9",
+   "bVII9",
+   "bIIImaj9",
+   "V7"
+  ]
+ },
+ "melodies": {
+  "A": [
+   "19:3 r:1 19:2 22:2 19:6 r:2",
+   "20:4 19:2 15:2 12:8",
+   "17:3 r:1 17:2 20:2 24:6 r:2",
+   "26:4 23:4 19:4 r:4"
+  ],
+  "A2": [
+   "24:4 22:2 19:2 15:6 r:2",
+   "15:2 19:2 20:4 19:8",
+   "17:4 15:2 12:2 14:8",
+   "19:12 r:4"
+  ],
+  "B": [
+   "24:6 22:2 20:8",
+   "22:8 19:4 17:4",
+   "22:6 20:2 19:4 15:4",
+   "23:8 26:8"
+  ]
+ },
+ "form": [
+  {
+   "sec": "intro",
+   "prog": "A",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0,
+    "bass": 0.4,
+    "lead": 0,
+    "counter": 0,
+    "pad": 0.6
+   },
+   "fade": 1
+  },
+  {
+   "sec": "theme",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {}
+  },
+  {
+   "sec": "bridge",
+   "prog": "B",
+   "bars": 8,
+   "mel": [
+    "B",
+    "B"
+   ],
+   "lv": {
+    "pad": 1,
+    "counter": 1
+   }
+  },
+  {
+   "sec": "breakdown",
+   "prog": "A",
+   "bars": 4,
+   "mel": [
+    "A2"
+   ],
+   "lv": {
+    "drums": 0,
+    "bass": 0.5,
+    "counter": 0
+   }
+  },
+  {
+   "sec": "reprise",
+   "prog": "A",
+   "bars": 8,
+   "mel": [
+    "A",
+    "A2"
+   ],
+   "lv": {
+    "counter": 1
+   }
+  },
+  {
+   "sec": "outro",
+   "prog": "B",
+   "bars": 4,
+   "mel": null,
+   "lv": {
+    "drums": 0.4,
+    "lead": 0,
+    "bass": 0.6
+   }
+  }
+ ],
+ "stems": {
+  "drums": {
+   "kit": "dusty",
+   "swing": 0.18,
+   "k": "x..x..x.x.x...x.",
+   "s": "....x..o....x...",
+   "h": "x.ox.ox.x.ox.oxo",
+   "oh": "",
+   "p": "",
+   "sh": "",
+   "groove": "dustydrive"
+  },
+  "bass": {
+   "inst": "upright",
+   "pat": [
+    [
+     0,
+     4,
+     0
+    ],
+    [
+     6,
+     2,
+     0
+    ],
+    [
+     10,
+     3,
+     7
+    ],
+    [
+     14,
+     2,
+     5
+    ]
+   ],
+   "line": "boom"
+  },
+  "chords": {
+   "inst": "organ",
+   "comp": [
+    [
+     [
+      0,
+      3,
+      1
+     ],
+     [
+      3,
+      2,
+      0.6
+     ],
+     [
+      8,
+      2,
+      0.9
+     ],
+     [
+      11,
+      3,
+      0.7
+     ]
+    ],
+    [
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      6,
+      2,
+      0.7
+     ],
+     [
+      8,
+      3,
+      0.9
+     ],
+     [
+      14,
+      2,
+      0.6
+     ]
+    ]
+   ],
+   "style": "chops"
+  },
+  "lead": {
+   "inst": "horn"
+  },
+  "texture": {
+   "type": "tape",
+   "level": 0.5
+  },
+  "texture2": {
+   "type": "vinyl",
+   "level": 0.5
+  }
+ },
+ "parents": [],
+ "created": 1796083824,
+ "bars_total": 36,
+ "duration_sec": 93.9,
+ "instrumentation": {
+  "drums": "dusty",
+  "bass": "upright",
+  "chords": "organ",
+  "lead": "horn",
+  "texture": "tape",
+  "texture2": "vinyl"
+ }
+}
