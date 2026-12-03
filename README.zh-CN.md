@@ -1,6 +1,6 @@
 <h1 align="center">BUGCITY</h1>
 
-<p align="center"><img src="assets/city.gif" alt="BUGCITY 实机画面：LUMA 和广告牌" width="100%"></p>
+<p align="center"><img src="assets/banner.gif" alt="BUGCITY 实机画面：LUMA 和广告牌" width="100%"></p>
 
 <p align="center"><b>你的机器人从不睡觉。你的虫子会。</b></p>
 
