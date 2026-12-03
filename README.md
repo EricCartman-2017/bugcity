@@ -1,5 +1,7 @@
 # BUGCITY
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 A pixel-art cyberpunk city that runs your bots. Every bot or AI terminal is a machine in the city, worked by a bug
 with its own look and personality. Bugs work their stations, go home to the Hive to sleep, and react when your
 bots print errors or crash. You get live terminals, an AI Foreman you can chat with, autopilots that watch your bots,
