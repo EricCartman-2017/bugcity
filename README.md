@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="BUGCITY: a neon pixel city at night" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="BUGCITY: LUMA the hologram idol dancing over a neon bug city at night" width="100%"></p>
 
 <p align="center"><b>Your bots never sleep. Your bugs do.</b></p>
 
@@ -15,7 +15,7 @@ It's 3 AM. Your scraper is on its fourth retry, your Discord bot just threw a st
 
 In **BUGCITY**, you don't read logs. You look out the window.
 
-Every bot you run becomes a machine in a rain-soaked neon city, worked by a bug with its own name, look and attitude. When a bot is busy, its bug hammers away. When it errors, the room flashes red. When it crashes, there's a gravestone. At night the bugs clock out and go home to their apartments in the Hive, and an AI Foreman stays up, watching, ready to restart what broke and tell you why.
+Every bot you run becomes a machine in a rain-soaked neon city, worked by a bug with its own name, look and attitude. When a bot is busy, its bug hammers away. When it errors, the room flashes red. When it crashes, there's a gravestone. At night the bugs clock out and go home to their apartments in the Hive, and an AI Foreman stays up, watching, ready to restart what broke and tell you why. Above it all, LUMA, the city's hologram idol, dances over the skyline while the billboards sell bugs new shells and energy drinks.
 
 Then you open the Forge, type *"add a weather tower on the roof"*, and the city builds it for you.
 
