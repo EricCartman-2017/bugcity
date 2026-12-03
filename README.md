@@ -1,11 +1,23 @@
-# BUGCITY
+<p align="center"><img src="assets/banner.svg" alt="BUGCITY: a neon pixel city at night" width="100%"></p>
 
-[English](README.md) | [中文](README.zh-CN.md)
+<p align="center"><b>Your bots never sleep. Your bugs do.</b></p>
 
-A pixel-art cyberpunk city that runs your bots. Every bot or AI terminal is a machine in the city, worked by a bug
-with its own look and personality. Bugs work their stations, go home to the Hive to sleep, and react when your
-bots print errors or crash. You get live terminals, an AI Foreman you can chat with, autopilots that watch your bots,
-helper agents, and a Builder that edits the app itself when you describe a feature.
+<p align="center">
+<a href="README.md">English</a> · <a href="README.zh-CN.md">中文</a> ·
+<img src="https://img.shields.io/badge/runs-100%25%20local-21f0ff?style=flat-square" alt="runs 100% local">
+<img src="https://img.shields.io/badge/AI-Claude%20%7C%20Gemini%20%7C%20ChatGPT-ff2bd6?style=flat-square" alt="Claude, Gemini or ChatGPT">
+<img src="https://img.shields.io/badge/license-MIT-ffd166?style=flat-square" alt="MIT license">
+</p>
+
+---
+
+It's 3 AM. Your scraper is on its fourth retry, your Discord bot just threw a stack trace, and somewhere a cron job is quietly dying.
+
+In **BUGCITY**, you don't read logs. You look out the window.
+
+Every bot you run becomes a machine in a rain-soaked neon city, worked by a bug with its own name, look and attitude. When a bot is busy, its bug hammers away. When it errors, the room flashes red. When it crashes, there's a gravestone. At night the bugs clock out and go home to their apartments in the Hive, and an AI Foreman stays up, watching, ready to restart what broke and tell you why.
+
+Then you open the Forge, type *"add a weather tower on the roof"*, and the city builds it for you.
 
 Runs only on your own computer (http://127.0.0.1:7777). Bring your own AI: Claude Code, Gemini CLI or ChatGPT's Codex CLI,
 signed in with your own account.

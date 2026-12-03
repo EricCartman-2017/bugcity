@@ -1,10 +1,24 @@
-# BUGCITY 虫城
+<p align="center"><img src="assets/banner.svg" alt="BUGCITY：夜晚的霓虹像素城市" width="100%"></p>
 
-[English](README.md) | 中文
+<p align="center"><b>你的机器人从不睡觉。你的虫子会。</b></p>
 
-一座像素风赛博朋克虫子城市，用来运行你的机器人（bots）。每个机器人或 AI 终端都是城里的一台机器，由一只有自己外形和性格的虫子操作。
-虫子们在工位上干活，晚上回到“蜂巢”公寓睡觉；你的机器人报错或崩溃时，它们也会有反应。
-你会得到：实时终端、可以聊天的 AI 工头（Foreman）、看守机器人的自动驾驶（Autopilot）、辅助 AI 代理，以及一个能根据你的描述自己修改这个应用的建造者（Builder）。
+<p align="center">
+<a href="README.md">English</a> · <a href="README.zh-CN.md">中文</a> ·
+<img src="https://img.shields.io/badge/runs-100%25%20local-21f0ff?style=flat-square" alt="完全本地运行">
+<img src="https://img.shields.io/badge/AI-Claude%20%7C%20Gemini%20%7C%20ChatGPT-ff2bd6?style=flat-square" alt="Claude、Gemini 或 ChatGPT">
+<img src="https://img.shields.io/badge/license-MIT-ffd166?style=flat-square" alt="MIT 许可证">
+</p>
+
+---
+
+凌晨三点。你的爬虫在第四次重试，Discord 机器人刚刚甩出一串报错，某个定时任务正在悄悄挂掉。
+
+在 **BUGCITY 虫城**里，你不用看日志，往窗外看就行。
+
+你运行的每个机器人都会变成一座雨夜霓虹城市里的一台机器，由一只有名字、有造型、有脾气的虫子操作。机器人忙的时候，虫子在埋头敲打；报错时，房间闪红光；崩溃了，会立起一块墓碑。到了晚上，虫子们下班回“蜂巢”公寓睡觉，只有 AI 工头还醒着，盯着全城，随时重启坏掉的东西，并告诉你原因。
+
+然后你打开熔炉，输入“在楼顶加一座天气塔”，城市就会自己把它建出来。
+
 
 只在你自己的电脑上运行（http://127.0.0.1:7777）。AI 自备：Claude Code、Gemini CLI 或 ChatGPT 的 Codex CLI，用你自己的账号登录。
 
