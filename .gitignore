@@ -35,3 +35,4 @@ coach/robinhood/
 paper/
 !**/.gitkeep
 .DS_Store
+assets/_*

@@ -1,4 +1,6 @@
-<p align="center"><img src="assets/banner.svg" alt="BUGCITY: LUMA the hologram idol dancing over a neon bug city at night" width="100%"></p>
+<h1 align="center">BUGCITY</h1>
+
+<p align="center"><img src="assets/city.gif" alt="BUGCITY running: the real city with LUMA and the billboards" width="100%"></p>
 
 <p align="center"><b>Your bots never sleep. Your bugs do.</b></p>
 
