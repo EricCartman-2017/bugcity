@@ -56,3 +56,7 @@ Add it to `bots` in `bots.json`, then click **Reload config**.
 ## Safety
 The app listens on 127.0.0.1 only. AI agents inside it are told never to place trades, touch credentials or delete files
 (see CLAUDE.md), and Claude Code sessions it starts have broker order tools blocked. Your `.env` is never committed.
+
+---
+
+Made by [@EricCartman-2017](https://github.com/EricCartman-2017). Stars and issues welcome.

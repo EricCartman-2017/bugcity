@@ -60,3 +60,7 @@ macOS 或 Linux（Windows 请用 WSL），Python 3.9+，git。
 
 ## 许可证
 MIT
+
+---
+
+作者：[@EricCartman-2017](https://github.com/EricCartman-2017)。欢迎点星和提 issue。
